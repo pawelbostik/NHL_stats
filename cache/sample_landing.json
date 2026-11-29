@@ -1,45 +1,53 @@
 {
- "playerId": 8477839,
+ "playerId": 8482518,
  "isActive": true,
- "currentTeamId": 7,
- "currentTeamAbbrev": "BUF",
+ "currentTeamId": 14,
+ "currentTeamAbbrev": "TBL",
  "fullTeamName": {
-  "default": "Buffalo Sabres",
-  "fr": "Sabres de Buffalo"
+  "default": "Tampa Bay Lightning",
+  "fr": "Lightning de Tampa Bay"
  },
  "teamCommonName": {
-  "default": "Sabres"
+  "default": "Lightning"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Buffalo",
-  "fr": "de Buffalo"
+  "default": "Tampa Bay",
+  "fr": "de Tampa Bay"
  },
  "firstName": {
-  "default": "Conor"
+  "default": "Lucas"
  },
  "lastName": {
-  "default": "Sheary"
+  "default": "Mercuri"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
- "sweaterNumber": 43,
- "position": "L",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8477839.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8477839.jpg",
- "heightInInches": 68,
- "heightInCentimeters": 173,
- "weightInPounds": 184,
- "weightInKilograms": 83,
- "birthDate": "1992-06-08",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+ "sweaterNumber": 75,
+ "position": "C",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482518.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8482518.jpg",
+ "heightInInches": 75,
+ "heightInCentimeters": 191,
+ "weightInPounds": 227,
+ "weightInKilograms": 103,
+ "birthDate": "2002-03-07",
  "birthCity": {
-  "default": "Winchester"
+  "default": "Montréal"
  },
  "birthStateProvince": {
-  "default": "Massachusetts"
+  "default": "Quebec",
+  "fr": "Québec"
  },
- "birthCountry": "USA",
- "shootsCatches": "L",
- "playerSlug": "conor-sheary-8477839",
+ "birthCountry": "CAN",
+ "shootsCatches": "R",
+ "draftDetails": {
+  "year": 2020,
+  "teamAbbrev": "CAR",
+  "round": 6,
+  "pickInRound": 4,
+  "overallPick": 159
+ },
+ "playerSlug": "lucas-mercuri-8482518",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -59,62 +67,44 @@
     "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 0
+    "shots": 2
    },
    "career": {
-    "assists": 154,
-    "gameWinningGoals": 22,
-    "gamesPlayed": 656,
-    "goals": 131,
-    "otGoals": 4,
-    "pim": 142,
-    "plusMinus": 4,
-    "points": 285,
-    "powerPlayGoals": 14,
-    "powerPlayPoints": 35,
-    "shootingPctg": 0.1189,
-    "shorthandedGoals": 3,
-    "shorthandedPoints": 3,
-    "shots": 1101
+    "assists": 0,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 1,
+    "goals": 0,
+    "otGoals": 0,
+    "pim": 0,
+    "plusMinus": 0,
+    "points": 0,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.0,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 2
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 154,
-   "avgToi": "13:57",
-   "faceoffWinningPctg": 0.4514,
-   "gameWinningGoals": 22,
-   "gamesPlayed": 656,
-   "goals": 131,
-   "otGoals": 4,
-   "pim": 142,
-   "plusMinus": 4,
-   "points": 285,
-   "powerPlayGoals": 14,
-   "powerPlayPoints": 35,
-   "shootingPctg": 0.1189,
-   "shorthandedGoals": 3,
-   "shorthandedPoints": 3,
-   "shots": 1101
-  },
-  "playoffs": {
-   "assists": 16,
-   "avgToi": "13:54",
-   "faceoffWinningPctg": 0.4285,
-   "gameWinningGoals": 1,
-   "gamesPlayed": 72,
-   "goals": 7,
-   "otGoals": 1,
-   "pim": 18,
-   "plusMinus": -11,
-   "points": 23,
+   "assists": 0,
+   "avgToi": "7:52",
+   "faceoffWinningPctg": 0.625,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 1,
+   "goals": 0,
+   "otGoals": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
    "powerPlayGoals": 0,
-   "powerPlayPoints": 3,
-   "shootingPctg": 0.0564,
+   "powerPlayPoints": 0,
+   "shootingPctg": 0.0,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 124
+   "shots": 2
   }
  },
  "shopLink": "#TODO",
@@ -123,134 +113,100 @@
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-11-27",
-   "gameId": 2026020413,
+   "gameDate": "2026-11-28",
+   "gameId": 2026020416,
    "gameTypeId": 2,
    "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "PIT",
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "FLA",
    "pim": 0,
    "plusMinus": 0,
    "points": 0,
    "powerPlayGoals": 0,
    "shifts": 15,
    "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "BUF",
-   "toi": "9:39"
+   "shots": 2,
+   "teamAbbrev": "TBL",
+   "toi": "7:52"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 2,
+   "assists": 0,
    "gameTypeId": 2,
-   "gamesPlayed": 29,
-   "goals": 2,
-   "leagueAbbrev": "USHS-Prep",
+   "gamesPlayed": 3,
+   "goals": 0,
+   "leagueAbbrev": "QBAA",
    "pim": 0,
-   "plusMinus": 0,
-   "points": 4,
-   "season": 20072008,
-   "sequence": 26608,
+   "points": 0,
+   "season": 20142015,
+   "sequence": 169151,
    "teamName": {
-    "default": "Cushing Academy"
+    "default": "Lac St-Louis Arsenal Bntm AAA R"
    }
   },
   {
-   "assists": 27,
+   "assists": 21,
    "gameTypeId": 2,
-   "gamesPlayed": 31,
-   "goals": 16,
-   "leagueAbbrev": "USHS-Prep",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 43,
-   "season": 20082009,
-   "sequence": 26608,
+   "gamesPlayed": 33,
+   "goals": 14,
+   "leagueAbbrev": "QM15AAA",
+   "pim": 43,
+   "points": 35,
+   "season": 20152016,
+   "sequence": 169167,
    "teamName": {
-    "default": "Cushing Academy"
+    "default": "Lac St-Louis Arsenal M15 AAA"
    }
   },
   {
-   "assists": 41,
+   "assists": 11,
    "gameTypeId": 2,
-   "gamesPlayed": 31,
-   "goals": 30,
-   "leagueAbbrev": "USHS-Prep",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 71,
-   "season": 20092010,
-   "sequence": 26608,
+   "gamesPlayed": 38,
+   "goals": 4,
+   "leagueAbbrev": "QMAAA",
+   "pim": 24,
+   "plusMinus": -14,
+   "points": 15,
+   "season": 20162017,
+   "sequence": 11,
    "teamName": {
-    "default": "Cushing Academy"
+    "default": "Châteauguay Grenadiers"
    }
-  }
- ],
- "awards": [
-  {
-   "trophy": {
-    "default": "Stanley Cup",
-    "fr": "Coupe Stanley"
-   },
-   "seasons": [
-    {
-     "assists": 5,
-     "blockedShots": 8,
-     "gameTypeId": 3,
-     "gamesPlayed": 22,
-     "goals": 2,
-     "hits": 29,
-     "pim": 4,
-     "plusMinus": -5,
-     "points": 7,
-     "seasonId": 20162017
-    },
-    {
-     "assists": 6,
-     "blockedShots": 13,
-     "gameTypeId": 3,
-     "gamesPlayed": 23,
-     "goals": 4,
-     "hits": 23,
-     "pim": 8,
-     "plusMinus": -1,
-     "points": 10,
-     "seasonId": 20152016
-    }
-   ]
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8484145,
+   "playerId": 8474590,
    "lastName": {
-    "default": "Benson"
+    "default": "Carlson"
    },
    "firstName": {
-    "default": "Zach"
+    "default": "John"
    },
-   "playerSlug": "zach-benson-8484145"
+   "playerSlug": "john-carlson-8474590"
   },
   {
-   "playerId": 8475842,
+   "playerId": 8478416,
    "lastName": {
-    "default": "Carrick"
+    "default": "Cernak",
+    "cs": "Černák",
+    "sk": "Černák"
    },
    "firstName": {
-    "default": "Sam"
+    "default": "Erik"
    },
-   "playerSlug": "sam-carrick-8475842"
+   "playerSlug": "erik-cernak-8478416"
   },
   {
-   "playerId": 8481806,
+   "playerId": 8478519,
    "lastName": {
-    "default": "Crevier"
+    "default": "Cirelli"
    },
    "firstName": {
-    "default": "Louis"
+    "default": "Anthony"
    },
-   "playerSlug": "louis-crevier-8481806"
+   "playerSlug": "anthony-cirelli-8478519"
   }
  ]
 }
