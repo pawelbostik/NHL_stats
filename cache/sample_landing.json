@@ -1,53 +1,45 @@
 {
- "playerId": 8482518,
+ "playerId": 8481163,
  "isActive": true,
- "currentTeamId": 14,
- "currentTeamAbbrev": "TBL",
+ "currentTeamId": 23,
+ "currentTeamAbbrev": "VAN",
  "fullTeamName": {
-  "default": "Tampa Bay Lightning",
-  "fr": "Lightning de Tampa Bay"
+  "default": "Vancouver Canucks",
+  "fr": "Canucks de Vancouver"
  },
  "teamCommonName": {
-  "default": "Lightning"
+  "default": "Canucks"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Tampa Bay",
-  "fr": "de Tampa Bay"
+  "default": "Vancouver",
+  "fr": "de Vancouver"
  },
  "firstName": {
-  "default": "Lucas"
+  "default": "Chase"
  },
  "lastName": {
-  "default": "Mercuri"
+  "default": "Wouters"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
- "sweaterNumber": 75,
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+ "sweaterNumber": 21,
  "position": "C",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482518.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8482518.jpg",
- "heightInInches": 75,
- "heightInCentimeters": 191,
- "weightInPounds": 227,
- "weightInKilograms": 103,
- "birthDate": "2002-03-07",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8481163.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8481163.jpg",
+ "heightInInches": 72,
+ "heightInCentimeters": 183,
+ "weightInPounds": 182,
+ "weightInKilograms": 83,
+ "birthDate": "2000-02-08",
  "birthCity": {
-  "default": "Montréal"
+  "default": "North Battleford"
  },
  "birthStateProvince": {
-  "default": "Quebec",
-  "fr": "Québec"
+  "default": "Saskatchewan"
  },
  "birthCountry": "CAN",
  "shootsCatches": "R",
- "draftDetails": {
-  "year": 2020,
-  "teamAbbrev": "CAR",
-  "round": 6,
-  "pickInRound": 4,
-  "overallPick": 159
- },
- "playerSlug": "lucas-mercuri-8482518",
+ "playerSlug": "chase-wouters-8481163",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -67,7 +59,7 @@
     "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 2
+    "shots": 0
    },
    "career": {
     "assists": 0,
@@ -80,18 +72,17 @@
     "points": 0,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 2
+    "shots": 0
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 0,
-   "avgToi": "7:52",
-   "faceoffWinningPctg": 0.625,
+   "avgToi": "7:51",
+   "faceoffWinningPctg": 0.3333,
    "gameWinningGoals": 0,
    "gamesPlayed": 1,
    "goals": 0,
@@ -101,10 +92,9 @@
    "points": 0,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
-   "shootingPctg": 0.0,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 2
+   "shots": 0
   }
  },
  "shopLink": "#TODO",
@@ -113,100 +103,97 @@
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-11-28",
-   "gameId": 2026020416,
+   "gameDate": "2026-11-29",
+   "gameId": 2026020429,
    "gameTypeId": 2,
    "goals": 0,
    "homeRoadFlag": "R",
-   "opponentAbbrev": "FLA",
+   "opponentAbbrev": "BOS",
    "pim": 0,
    "plusMinus": 0,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 15,
+   "shifts": 18,
    "shorthandedGoals": 0,
-   "shots": 2,
-   "teamAbbrev": "TBL",
-   "toi": "7:52"
+   "shots": 0,
+   "teamAbbrev": "VAN",
+   "toi": "7:51"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 0,
+   "assists": 2,
    "gameTypeId": 2,
-   "gamesPlayed": 3,
+   "gamesPlayed": 5,
    "goals": 0,
-   "leagueAbbrev": "QBAA",
-   "pim": 0,
-   "points": 0,
-   "season": 20142015,
-   "sequence": 169151,
-   "teamName": {
-    "default": "Lac St-Louis Arsenal Bntm AAA R"
-   }
-  },
-  {
-   "assists": 21,
-   "gameTypeId": 2,
-   "gamesPlayed": 33,
-   "goals": 14,
-   "leagueAbbrev": "QM15AAA",
-   "pim": 43,
-   "points": 35,
-   "season": 20152016,
-   "sequence": 169167,
-   "teamName": {
-    "default": "Lac St-Louis Arsenal M15 AAA"
-   }
-  },
-  {
-   "assists": 11,
-   "gameTypeId": 2,
-   "gamesPlayed": 38,
-   "goals": 4,
-   "leagueAbbrev": "QMAAA",
-   "pim": 24,
-   "plusMinus": -14,
-   "points": 15,
-   "season": 20162017,
+   "leagueAbbrev": "Brick Invitational",
+   "pim": 4,
+   "points": 2,
+   "season": 20092010,
    "sequence": 11,
    "teamName": {
-    "default": "Châteauguay Grenadiers"
+    "default": "Team Brick Alberta"
+   }
+  },
+  {
+   "assists": 0,
+   "gameTypeId": 3,
+   "gamesPlayed": 1,
+   "goals": 0,
+   "leagueAbbrev": "Brick Invitational",
+   "pim": 0,
+   "points": 0,
+   "season": 20092010,
+   "sequence": 11,
+   "teamName": {
+    "default": "Team Brick Alberta"
+   }
+  },
+  {
+   "assists": 25,
+   "gameTypeId": 2,
+   "gamesPlayed": 33,
+   "goals": 12,
+   "leagueAbbrev": "AMBHL",
+   "pim": 24,
+   "points": 37,
+   "season": 20132014,
+   "sequence": 61178,
+   "teamName": {
+    "default": "Lloydminster Heat Bantam AAA"
    }
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8474590,
+   "playerId": 8483395,
    "lastName": {
-    "default": "Carlson"
+    "default": "Bains"
    },
    "firstName": {
-    "default": "John"
+    "default": "Arshdeep"
    },
-   "playerSlug": "john-carlson-8474590"
+   "playerSlug": "arshdeep-bains-8483395"
   },
   {
-   "playerId": 8478416,
+   "playerId": 8478444,
    "lastName": {
-    "default": "Cernak",
-    "cs": "Černák",
-    "sk": "Černák"
+    "default": "Boeser"
    },
    "firstName": {
-    "default": "Erik"
+    "default": "Brock"
    },
-   "playerSlug": "erik-cernak-8478416"
+   "playerSlug": "brock-boeser-8478444"
   },
   {
-   "playerId": 8478519,
+   "playerId": 8478465,
    "lastName": {
-    "default": "Cirelli"
+    "default": "Brisebois"
    },
    "firstName": {
-    "default": "Anthony"
+    "default": "Guillaume"
    },
-   "playerSlug": "anthony-cirelli-8478519"
+   "playerSlug": "guillaume-brisebois-8478465"
   }
  ]
 }
