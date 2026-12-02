@@ -1,5 +1,5 @@
 {
- "playerId": 8481163,
+ "playerId": 8483467,
  "isActive": true,
  "currentTeamId": 23,
  "currentTeamAbbrev": "VAN",
@@ -15,31 +15,38 @@
   "fr": "de Vancouver"
  },
  "firstName": {
-  "default": "Chase"
+  "default": "Kirill"
  },
  "lastName": {
-  "default": "Wouters"
+  "default": "Kudryavtsev"
  },
  "badges": [],
  "teamLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
- "sweaterNumber": 21,
- "position": "C",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8481163.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8481163.jpg",
- "heightInInches": 72,
- "heightInCentimeters": 183,
- "weightInPounds": 182,
- "weightInKilograms": 83,
- "birthDate": "2000-02-08",
+ "sweaterNumber": 59,
+ "position": "D",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483467.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8483467.jpg",
+ "heightInInches": 71,
+ "heightInCentimeters": 180,
+ "weightInPounds": 200,
+ "weightInKilograms": 91,
+ "birthDate": "2004-02-05",
  "birthCity": {
-  "default": "North Battleford"
+  "default": "Yaroslavl",
+  "cs": "Jaroslavl",
+  "fi": "Jaroslavl",
+  "sk": "Jaroslavl"
  },
- "birthStateProvince": {
-  "default": "Saskatchewan"
+ "birthCountry": "RUS",
+ "shootsCatches": "L",
+ "draftDetails": {
+  "year": 2022,
+  "teamAbbrev": "VAN",
+  "round": 7,
+  "pickInRound": 15,
+  "overallPick": 208
  },
- "birthCountry": "CAN",
- "shootsCatches": "R",
- "playerSlug": "chase-wouters-8481163",
+ "playerSlug": "kirill-kudryavtsev-8483467",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -52,49 +59,50 @@
     "goals": 0,
     "otGoals": 0,
     "pim": 0,
-    "plusMinus": 0,
+    "plusMinus": -1,
     "points": 0,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
     "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 0
+    "shots": 2
    },
    "career": {
-    "assists": 0,
+    "assists": 2,
     "gameWinningGoals": 0,
-    "gamesPlayed": 1,
+    "gamesPlayed": 5,
     "goals": 0,
     "otGoals": 0,
     "pim": 0,
-    "plusMinus": 0,
-    "points": 0,
+    "plusMinus": 3,
+    "points": 2,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
+    "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 0
+    "shots": 6
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 0,
-   "avgToi": "7:51",
-   "faceoffWinningPctg": 0.3333,
+   "assists": 2,
+   "avgToi": "15:02",
    "gameWinningGoals": 0,
-   "gamesPlayed": 1,
+   "gamesPlayed": 5,
    "goals": 0,
    "otGoals": 0,
    "pim": 0,
-   "plusMinus": 0,
-   "points": 0,
+   "plusMinus": 3,
+   "points": 2,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
+   "shootingPctg": 0.0,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 0
+   "shots": 6
   }
  },
  "shopLink": "#TODO",
@@ -103,64 +111,65 @@
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-11-29",
-   "gameId": 2026020429,
+   "gameDate": "2026-12-01",
+   "gameId": 2026020439,
    "gameTypeId": 2,
    "goals": 0,
    "homeRoadFlag": "R",
-   "opponentAbbrev": "BOS",
+   "opponentAbbrev": "WSH",
    "pim": 0,
-   "plusMinus": 0,
+   "plusMinus": -1,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 18,
+   "shifts": 22,
    "shorthandedGoals": 0,
-   "shots": 0,
+   "shots": 2,
    "teamAbbrev": "VAN",
-   "toi": "7:51"
+   "toi": "15:40"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 2,
-   "gameTypeId": 2,
-   "gamesPlayed": 5,
-   "goals": 0,
-   "leagueAbbrev": "Brick Invitational",
-   "pim": 4,
-   "points": 2,
-   "season": 20092010,
-   "sequence": 11,
-   "teamName": {
-    "default": "Team Brick Alberta"
-   }
-  },
-  {
    "assists": 0,
-   "gameTypeId": 3,
+   "gameTypeId": 2,
    "gamesPlayed": 1,
    "goals": 0,
-   "leagueAbbrev": "Brick Invitational",
+   "leagueAbbrev": "Russia U16",
    "pim": 0,
    "points": 0,
-   "season": 20092010,
+   "season": 20182019,
    "sequence": 11,
    "teamName": {
-    "default": "Team Brick Alberta"
+    "default": "Lokomotiv-2004 Yaroslavl U16"
    }
   },
   {
-   "assists": 25,
+   "assists": 28,
    "gameTypeId": 2,
-   "gamesPlayed": 33,
-   "goals": 12,
-   "leagueAbbrev": "AMBHL",
+   "gamesPlayed": 27,
+   "goals": 7,
+   "leagueAbbrev": "Russia U16",
    "pim": 24,
-   "points": 37,
-   "season": 20132014,
-   "sequence": 61178,
+   "points": 35,
+   "season": 20192020,
+   "sequence": 11,
    "teamName": {
-    "default": "Lloydminster Heat Bantam AAA"
+    "default": "Lokomotiv-2004 Yaroslavl U16"
+   }
+  },
+  {
+   "assists": 4,
+   "gameTypeId": 2,
+   "gamesPlayed": 4,
+   "goals": 0,
+   "leagueAbbrev": "YOG",
+   "pim": 0,
+   "plusMinus": 6,
+   "points": 4,
+   "season": 20192020,
+   "sequence": 12,
+   "teamName": {
+    "default": "Russia U16"
    }
   }
  ],
