@@ -1,117 +1,91 @@
 {
- "playerId": 8481167,
+ "playerId": 8483668,
  "isActive": true,
- "currentTeamId": 20,
- "currentTeamAbbrev": "CGY",
+ "currentTeamId": 55,
+ "currentTeamAbbrev": "SEA",
  "fullTeamName": {
-  "default": "Calgary Flames",
-  "fr": "Flames de Calgary"
+  "default": "Seattle Kraken",
+  "fr": "Kraken de Seattle"
  },
  "teamCommonName": {
-  "default": "Flames"
+  "default": "Kraken"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Calgary",
-  "fr": "de Calgary"
+  "default": "Seattle",
+  "fr": "de Seattle"
  },
  "firstName": {
-  "default": "Brayden"
+  "default": "Nikke"
  },
  "lastName": {
-  "default": "Pachal"
+  "default": "Kokko"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
- "sweaterNumber": 94,
- "position": "D",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481167.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8481167.jpg",
- "heightInInches": 74,
- "heightInCentimeters": 188,
- "weightInPounds": 202,
- "weightInKilograms": 92,
- "birthDate": "1999-08-23",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+ "sweaterNumber": 39,
+ "position": "G",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483668.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8483668.jpg",
+ "heightInInches": 75,
+ "heightInCentimeters": 191,
+ "weightInPounds": 184,
+ "weightInKilograms": 83,
+ "birthDate": "2004-03-14",
  "birthCity": {
-  "default": "Estevan"
+  "default": "Oulu",
+  "sv": "Uleåborg"
  },
- "birthStateProvince": {
-  "default": "Saskatchewan"
+ "birthCountry": "FIN",
+ "shootsCatches": "L",
+ "draftDetails": {
+  "year": 2022,
+  "teamAbbrev": "SEA",
+  "round": 2,
+  "pickInRound": 26,
+  "overallPick": 58
  },
- "birthCountry": "CAN",
- "shootsCatches": "R",
- "playerSlug": "brayden-pachal-8481167",
+ "playerSlug": "nikke-kokko-8483668",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 0,
-    "gameWinningGoals": 0,
     "gamesPlayed": 1,
-    "goals": 0,
-    "otGoals": 0,
-    "pim": 0,
-    "plusMinus": -1,
-    "points": 0,
-    "powerPlayGoals": 0,
-    "powerPlayPoints": 0,
-    "shootingPctg": 0.0,
-    "shorthandedGoals": 0,
-    "shorthandedPoints": 0,
-    "shots": 0
+    "goalsAgainstAvg": 3.751303,
+    "losses": 0,
+    "otLosses": 0,
+    "savePctg": 0.869565,
+    "shutouts": 0,
+    "wins": 1
    },
    "career": {
-    "assists": 22,
-    "gameWinningGoals": 0,
-    "gamesPlayed": 178,
-    "goals": 6,
-    "otGoals": 0,
-    "pim": 194,
-    "plusMinus": 0,
-    "points": 28,
-    "powerPlayGoals": 0,
-    "powerPlayPoints": 0,
-    "shootingPctg": 0.0375,
-    "shorthandedGoals": 0,
-    "shorthandedPoints": 2,
-    "shots": 160
+    "gamesPlayed": 5,
+    "goalsAgainstAvg": 3.28617,
+    "losses": 2,
+    "otLosses": 0,
+    "savePctg": 0.873874,
+    "shutouts": 0,
+    "wins": 2
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 22,
-   "avgToi": "14:21",
-   "gameWinningGoals": 0,
-   "gamesPlayed": 178,
-   "goals": 6,
-   "otGoals": 0,
-   "pim": 194,
-   "plusMinus": 0,
-   "points": 28,
-   "powerPlayGoals": 0,
-   "powerPlayPoints": 0,
-   "shootingPctg": 0.0375,
-   "shorthandedGoals": 0,
-   "shorthandedPoints": 2,
-   "shots": 160
-  },
-  "playoffs": {
    "assists": 0,
-   "avgToi": "11:45",
-   "gameWinningGoals": 0,
-   "gamesPlayed": 1,
+   "gamesPlayed": 5,
+   "gamesStarted": 4,
    "goals": 0,
-   "otGoals": 0,
-   "pim": 2,
-   "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "powerPlayPoints": 0,
-   "shorthandedGoals": 0,
-   "shorthandedPoints": 0,
-   "shots": 0
+   "goalsAgainst": 14,
+   "goalsAgainstAvg": 3.28617,
+   "losses": 2,
+   "otLosses": 0,
+   "pim": 0,
+   "savePctg": 0.873874,
+   "shotsAgainst": 111,
+   "shutouts": 0,
+   "timeOnIce": "255:37",
+   "wins": 2
   }
  },
  "shopLink": "#TODO",
@@ -119,120 +93,94 @@
  "watchLink": "#TODO",
  "last5Games": [
   {
-   "assists": 0,
+   "decision": "W",
    "gameDate": "2026-12-03",
-   "gameId": 2026020455,
+   "gameId": 2026020457,
    "gameTypeId": 2,
-   "goals": 0,
+   "gamesStarted": 1,
+   "goalsAgainst": 3,
    "homeRoadFlag": "H",
-   "opponentAbbrev": "BUF",
-   "pim": 0,
-   "plusMinus": -1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 17,
-   "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "CGY",
-   "toi": "12:23"
+   "opponentAbbrev": "DAL",
+   "penaltyMins": 0,
+   "savePctg": 0.869565,
+   "shotsAgainst": 23,
+   "teamAbbrev": "SEA",
+   "toi": "47:59"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 1,
    "gameTypeId": 2,
-   "gamesPlayed": 5,
-   "goals": 1,
-   "leagueAbbrev": "Brick Invitational",
-   "pim": 0,
-   "points": 2,
-   "season": 20082009,
-   "sequence": 11,
+   "gamesPlayed": 16,
+   "goalsAgainst": 48,
+   "goalsAgainstAvg": 3.0,
+   "leagueAbbrev": "U16 SM-sarja",
+   "savePctg": 0.908,
+   "season": 20182019,
+   "sequence": 81423,
+   "shotsAgainst": 521,
    "teamName": {
-    "default": "Team Saskatchewan"
+    "default": "Kärpät U16"
    }
   },
   {
-   "assists": 1,
    "gameTypeId": 3,
-   "gamesPlayed": 5,
-   "goals": 1,
-   "leagueAbbrev": "Brick Invitational",
-   "pim": 0,
-   "points": 2,
-   "season": 20082009,
-   "sequence": 129697,
+   "gamesPlayed": 7,
+   "goalsAgainst": 19,
+   "goalsAgainstAvg": 2.71,
+   "leagueAbbrev": "U16 SM-sarja",
+   "savePctg": 0.912,
+   "season": 20182019,
+   "sequence": 81423,
+   "shotsAgainst": 215,
    "teamName": {
-    "default": "Team Saskatchewan"
+    "default": "Kärpät U16"
    }
   },
   {
-   "assists": 7,
    "gameTypeId": 2,
-   "gamesPlayed": 24,
-   "goals": 0,
-   "leagueAbbrev": "SBAAHL",
-   "pim": 28,
-   "points": 7,
-   "season": 20122013,
-   "sequence": 128960,
+   "gamesPlayed": 1,
+   "goalsAgainst": 1,
+   "leagueAbbrev": "U20 SM-liiga",
+   "savePctg": 0.923,
+   "season": 20192020,
+   "sequence": 23090,
+   "shotsAgainst": 13,
    "teamName": {
-    "default": "Estevan Bruins Bantam AA"
+    "default": "Kärpät U20"
    }
-  }
- ],
- "awards": [
-  {
-   "trophy": {
-    "default": "Stanley Cup",
-    "fr": "Coupe Stanley"
-   },
-   "seasons": [
-    {
-     "assists": 0,
-     "blockedShots": 1,
-     "gameTypeId": 3,
-     "gamesPlayed": 1,
-     "goals": 0,
-     "hits": 0,
-     "pim": 2,
-     "plusMinus": 0,
-     "points": 0,
-     "seasonId": 20222023
-    }
-   ]
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8474150,
+   "playerId": 8482665,
    "lastName": {
-    "default": "Backlund"
+    "default": "Beniers"
    },
    "firstName": {
-    "default": "Mikael"
+    "default": "Matty"
    },
-   "playerSlug": "mikael-backlund-8474150"
+   "playerSlug": "matty-beniers-8482665"
   },
   {
-   "playerId": 8480860,
+   "playerId": 8484800,
    "lastName": {
-    "default": "Bahl"
+    "default": "Catton"
    },
    "firstName": {
-    "default": "Kevin"
+    "default": "Berkly"
    },
-   "playerSlug": "kevin-bahl-8480860"
+   "playerSlug": "berkly-catton-8484800"
   },
   {
-   "playerId": 8484154,
+   "playerId": 8478916,
    "lastName": {
-    "default": "Castagna"
+    "default": "Daccord"
    },
    "firstName": {
-    "default": "Jonathan"
+    "default": "Joey"
    },
-   "playerSlug": "jonathan-castagna-8484154"
+   "playerSlug": "joey-daccord-8478916"
   }
  ]
 }
