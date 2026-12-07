@@ -1,107 +1,90 @@
 {
- "playerId": 8482759,
+ "playerId": 8484996,
  "isActive": true,
- "currentTeamId": 22,
- "currentTeamAbbrev": "EDM",
+ "currentTeamId": 21,
+ "currentTeamAbbrev": "COL",
  "fullTeamName": {
-  "default": "Edmonton Oilers",
-  "fr": "Oilers d'Edmonton"
+  "default": "Colorado Avalanche",
+  "fr": "Avalanche du Colorado"
  },
  "teamCommonName": {
-  "default": "Oilers"
+  "default": "Avalanche"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Edmonton",
-  "fr": "d'Edmonton"
+  "default": "Colorado",
+  "fr": "du Colorado"
  },
  "firstName": {
-  "default": "Viljami"
+  "default": "Ilya"
  },
  "lastName": {
-  "default": "Marjala"
+  "default": "Nabokov"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
- "sweaterNumber": 57,
- "position": "L",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482759.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8482759.jpg",
- "heightInInches": 73,
- "heightInCentimeters": 185,
- "weightInPounds": 186,
- "weightInKilograms": 84,
- "birthDate": "2003-01-29",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+ "sweaterNumber": 30,
+ "position": "G",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484996.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8484996.jpg",
+ "heightInInches": 72,
+ "heightInCentimeters": 183,
+ "weightInPounds": 179,
+ "weightInKilograms": 81,
+ "birthDate": "2003-03-27",
  "birthCity": {
-  "default": "Oulu",
-  "sv": "Uleåborg"
+  "default": "Kasli"
  },
- "birthCountry": "FIN",
+ "birthCountry": "RUS",
  "shootsCatches": "L",
  "draftDetails": {
-  "year": 2021,
-  "teamAbbrev": "BUF",
-  "round": 5,
-  "pickInRound": 31,
-  "overallPick": 159
+  "year": 2024,
+  "teamAbbrev": "COL",
+  "round": 2,
+  "pickInRound": 6,
+  "overallPick": 38
  },
- "playerSlug": "viljami-marjala-8482759",
+ "playerSlug": "ilya-nabokov-8484996",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 0,
-    "gameWinningGoals": 0,
     "gamesPlayed": 1,
-    "goals": 0,
-    "otGoals": 0,
-    "pim": 0,
-    "plusMinus": 0,
-    "points": 0,
-    "powerPlayGoals": 0,
-    "powerPlayPoints": 0,
-    "shootingPctg": 0.0,
-    "shorthandedGoals": 0,
-    "shorthandedPoints": 0,
-    "shots": 1
+    "goalsAgainstAvg": 0.923077,
+    "losses": 0,
+    "otLosses": 0,
+    "savePctg": 0.964286,
+    "shutouts": 0,
+    "wins": 1
    },
    "career": {
-    "assists": 0,
-    "gameWinningGoals": 0,
     "gamesPlayed": 1,
-    "goals": 0,
-    "otGoals": 0,
-    "pim": 0,
-    "plusMinus": 0,
-    "points": 0,
-    "powerPlayGoals": 0,
-    "powerPlayPoints": 0,
-    "shootingPctg": 0.0,
-    "shorthandedGoals": 0,
-    "shorthandedPoints": 0,
-    "shots": 1
+    "goalsAgainstAvg": 0.923076,
+    "losses": 0,
+    "otLosses": 0,
+    "savePctg": 0.964286,
+    "shutouts": 0,
+    "wins": 1
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 0,
-   "avgToi": "9:24",
-   "faceoffWinningPctg": 0.5,
-   "gameWinningGoals": 0,
    "gamesPlayed": 1,
+   "gamesStarted": 1,
    "goals": 0,
-   "otGoals": 0,
+   "goalsAgainst": 1,
+   "goalsAgainstAvg": 0.923076,
+   "losses": 0,
+   "otLosses": 0,
    "pim": 0,
-   "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "powerPlayPoints": 0,
-   "shootingPctg": 0.0,
-   "shorthandedGoals": 0,
-   "shorthandedPoints": 0,
-   "shots": 1
+   "savePctg": 0.964286,
+   "shotsAgainst": 28,
+   "shutouts": 0,
+   "timeOnIce": "65:00",
+   "wins": 1
   }
  },
  "shopLink": "#TODO",
@@ -109,98 +92,98 @@
  "watchLink": "#TODO",
  "last5Games": [
   {
-   "assists": 0,
-   "gameDate": "2026-12-06",
-   "gameId": 2026020479,
+   "decision": "W",
+   "gameDate": "2026-12-07",
+   "gameId": 2026020482,
    "gameTypeId": 2,
-   "goals": 0,
+   "gamesStarted": 1,
+   "goalsAgainst": 1,
    "homeRoadFlag": "R",
-   "opponentAbbrev": "CHI",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 14,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "EDM",
-   "toi": "9:24"
+   "opponentAbbrev": "NYI",
+   "penaltyMins": 0,
+   "savePctg": 0.964286,
+   "shotsAgainst": 28,
+   "teamAbbrev": "COL",
+   "toi": "65:00"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 6,
    "gameTypeId": 2,
-   "gamesPlayed": 7,
-   "goals": 4,
-   "leagueAbbrev": "WSI U13",
-   "pim": 0,
-   "points": 10,
-   "season": 20152016,
-   "sequence": 11,
+   "gamesPlayed": 2,
+   "goalsAgainst": 9,
+   "leagueAbbrev": "Russia U17",
+   "savePctg": 0.824,
+   "season": 20182019,
+   "sequence": 92348,
+   "shotsAgainst": 51,
    "teamName": {
-    "default": "Finland Selects U13"
+    "default": "Metallurg Magnitogorsk U17"
    }
   },
   {
-   "assists": 11,
    "gameTypeId": 2,
-   "gamesPlayed": 18,
-   "goals": 5,
-   "leagueAbbrev": "U16 SM-sarja",
-   "pim": 20,
-   "points": 16,
-   "season": 20172018,
-   "sequence": 11,
+   "gamesPlayed": 17,
+   "goalsAgainst": 40,
+   "leagueAbbrev": "Russia U16",
+   "savePctg": 0.908,
+   "season": 20182019,
+   "sequence": 199607,
+   "shotsAgainst": 434,
    "teamName": {
-    "default": "Kärpät U16"
+    "default": "Metallurg Magnitogorsk U16"
    }
   },
   {
-   "assists": 3,
-   "gameTypeId": 3,
-   "gamesPlayed": 4,
-   "goals": 1,
-   "leagueAbbrev": "U16 SM-sarja",
-   "pim": 4,
-   "points": 4,
-   "season": 20172018,
-   "sequence": 11,
+   "gameTypeId": 2,
+   "gamesPlayed": 2,
+   "goalsAgainst": 1,
+   "goalsAgainstAvg": 2.26,
+   "leagueAbbrev": "MHL",
+   "losses": 0,
+   "otLosses": 0,
+   "savePctg": 0.917,
+   "season": 20192020,
+   "sequence": 49662,
+   "shotsAgainst": 12,
+   "shutouts": 0,
    "teamName": {
-    "default": "Kärpät U16"
-   }
+    "default": "Stalnye Lisy Magnitogorsk"
+   },
+   "timeOnIce": "26:33",
+   "wins": 0
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8475883,
+   "playerId": 8481550,
    "lastName": {
-    "default": "Andersen"
+    "default": "Beckman"
    },
    "firstName": {
-    "default": "Frederik"
+    "default": "Adam"
    },
-   "playerSlug": "frederik-andersen-8475883"
+   "playerSlug": "adam-beckman-8481550"
   },
   {
-   "playerId": 8480803,
+   "playerId": 8478406,
    "lastName": {
-    "default": "Bouchard"
+    "default": "Blackwood"
    },
    "firstName": {
-    "default": "Evan"
+    "default": "Mackenzie"
    },
-   "playerSlug": "evan-bouchard-8480803"
+   "playerSlug": "mackenzie-blackwood-8478406"
   },
   {
-   "playerId": 8482703,
+   "playerId": 8470613,
    "lastName": {
-    "default": "Dach"
+    "default": "Burns"
    },
    "firstName": {
-    "default": "Colton"
+    "default": "Brent"
    },
-   "playerSlug": "colton-dach-8482703"
+   "playerSlug": "brent-burns-8470613"
   }
  ]
 }
