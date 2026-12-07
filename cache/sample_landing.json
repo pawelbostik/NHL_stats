@@ -1,54 +1,50 @@
 {
- "playerId": 8481592,
+ "playerId": 8482759,
  "isActive": true,
- "currentTeamId": 14,
- "currentTeamAbbrev": "TBL",
+ "currentTeamId": 22,
+ "currentTeamAbbrev": "EDM",
  "fullTeamName": {
-  "default": "Tampa Bay Lightning",
-  "fr": "Lightning de Tampa Bay"
+  "default": "Edmonton Oilers",
+  "fr": "Oilers d'Edmonton"
  },
  "teamCommonName": {
-  "default": "Lightning"
+  "default": "Oilers"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Tampa Bay",
-  "fr": "de Tampa Bay"
+  "default": "Edmonton",
+  "fr": "d'Edmonton"
  },
  "firstName": {
-  "default": "Jakob"
+  "default": "Viljami"
  },
  "lastName": {
-  "default": "Pelletier"
+  "default": "Marjala"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
- "sweaterNumber": 22,
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+ "sweaterNumber": 57,
  "position": "L",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481592.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8481592.jpg",
- "heightInInches": 70,
- "heightInCentimeters": 178,
- "weightInPounds": 173,
- "weightInKilograms": 78,
- "birthDate": "2001-03-07",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482759.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8482759.jpg",
+ "heightInInches": 73,
+ "heightInCentimeters": 185,
+ "weightInPounds": 186,
+ "weightInKilograms": 84,
+ "birthDate": "2003-01-29",
  "birthCity": {
-  "default": "Quebec City",
-  "fr": "Québec"
+  "default": "Oulu",
+  "sv": "Uleåborg"
  },
- "birthStateProvince": {
-  "default": "Quebec",
-  "fr": "Québec"
- },
- "birthCountry": "CAN",
+ "birthCountry": "FIN",
  "shootsCatches": "L",
  "draftDetails": {
-  "year": 2019,
-  "teamAbbrev": "CGY",
-  "round": 1,
-  "pickInRound": 26,
-  "overallPick": 26
+  "year": 2021,
+  "teamAbbrev": "BUF",
+  "round": 5,
+  "pickInRound": 31,
+  "overallPick": 159
  },
- "playerSlug": "jakob-pelletier-8481592",
+ "playerSlug": "viljami-marjala-8482759",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -68,44 +64,44 @@
     "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 2
+    "shots": 1
    },
    "career": {
-    "assists": 18,
-    "gameWinningGoals": 3,
-    "gamesPlayed": 92,
-    "goals": 11,
+    "assists": 0,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 1,
+    "goals": 0,
     "otGoals": 0,
-    "pim": 14,
-    "plusMinus": 2,
-    "points": 29,
-    "powerPlayGoals": 2,
-    "powerPlayPoints": 3,
-    "shootingPctg": 0.094,
+    "pim": 0,
+    "plusMinus": 0,
+    "points": 0,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 117
+    "shots": 1
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 18,
-   "avgToi": "11:49",
-   "faceoffWinningPctg": 0.42,
-   "gameWinningGoals": 3,
-   "gamesPlayed": 92,
-   "goals": 11,
+   "assists": 0,
+   "avgToi": "9:24",
+   "faceoffWinningPctg": 0.5,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 1,
+   "goals": 0,
    "otGoals": 0,
-   "pim": 14,
-   "plusMinus": 2,
-   "points": 29,
-   "powerPlayGoals": 2,
-   "powerPlayPoints": 3,
-   "shootingPctg": 0.094,
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "shootingPctg": 0.0,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 117
+   "shots": 1
   }
  },
  "shopLink": "#TODO",
@@ -114,99 +110,97 @@
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-12-05",
-   "gameId": 2026020469,
+   "gameDate": "2026-12-06",
+   "gameId": 2026020479,
    "gameTypeId": 2,
    "goals": 0,
    "homeRoadFlag": "R",
-   "opponentAbbrev": "OTT",
+   "opponentAbbrev": "CHI",
    "pim": 0,
    "plusMinus": 0,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 18,
+   "shifts": 14,
    "shorthandedGoals": 0,
-   "shots": 2,
-   "teamAbbrev": "TBL",
-   "toi": "12:30"
+   "shots": 1,
+   "teamAbbrev": "EDM",
+   "toi": "9:24"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 4,
+   "assists": 6,
    "gameTypeId": 2,
-   "gamesPlayed": 6,
-   "goals": 8,
-   "leagueAbbrev": "QC Int PW",
-   "pim": 4,
-   "points": 12,
-   "season": 20122013,
-   "sequence": 11,
-   "teamName": {
-    "default": "Québec Citadelles"
-   }
-  },
-  {
-   "assists": 4,
-   "gameTypeId": 3,
-   "gamesPlayed": 6,
-   "goals": 8,
-   "leagueAbbrev": "QC Int PW",
-   "pim": 4,
-   "points": 12,
-   "season": 20122013,
-   "sequence": 10247295,
-   "teamName": {
-    "default": "Québec Citadelles"
-   }
-  },
-  {
-   "assists": 4,
-   "gameTypeId": 2,
-   "gamesPlayed": 3,
-   "goals": 1,
-   "leagueAbbrev": "QC Int PW",
+   "gamesPlayed": 7,
+   "goals": 4,
+   "leagueAbbrev": "WSI U13",
    "pim": 0,
-   "points": 5,
-   "season": 20132014,
+   "points": 10,
+   "season": 20152016,
    "sequence": 11,
    "teamName": {
-    "default": "Québec Jr. Nordiques"
+    "default": "Finland Selects U13"
+   }
+  },
+  {
+   "assists": 11,
+   "gameTypeId": 2,
+   "gamesPlayed": 18,
+   "goals": 5,
+   "leagueAbbrev": "U16 SM-sarja",
+   "pim": 20,
+   "points": 16,
+   "season": 20172018,
+   "sequence": 11,
+   "teamName": {
+    "default": "Kärpät U16"
+   }
+  },
+  {
+   "assists": 3,
+   "gameTypeId": 3,
+   "gamesPlayed": 4,
+   "goals": 1,
+   "leagueAbbrev": "U16 SM-sarja",
+   "pim": 4,
+   "points": 4,
+   "season": 20172018,
+   "sequence": 11,
+   "teamName": {
+    "default": "Kärpät U16"
    }
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8474590,
+   "playerId": 8475883,
    "lastName": {
-    "default": "Carlson"
+    "default": "Andersen"
    },
    "firstName": {
-    "default": "John"
+    "default": "Frederik"
    },
-   "playerSlug": "john-carlson-8474590"
+   "playerSlug": "frederik-andersen-8475883"
   },
   {
-   "playerId": 8478416,
+   "playerId": 8480803,
    "lastName": {
-    "default": "Cernak",
-    "cs": "Černák",
-    "sk": "Černák"
+    "default": "Bouchard"
    },
    "firstName": {
-    "default": "Erik"
+    "default": "Evan"
    },
-   "playerSlug": "erik-cernak-8478416"
+   "playerSlug": "evan-bouchard-8480803"
   },
   {
-   "playerId": 8478519,
+   "playerId": 8482703,
    "lastName": {
-    "default": "Cirelli"
+    "default": "Dach"
    },
    "firstName": {
-    "default": "Anthony"
+    "default": "Colton"
    },
-   "playerSlug": "anthony-cirelli-8478519"
+   "playerSlug": "colton-dach-8482703"
   }
  ]
 }
