@@ -1,90 +1,127 @@
 {
- "playerId": 8484996,
+ "playerId": 8475765,
  "isActive": true,
- "currentTeamId": 21,
- "currentTeamAbbrev": "COL",
+ "currentTeamId": 3,
+ "currentTeamAbbrev": "NYR",
  "fullTeamName": {
-  "default": "Colorado Avalanche",
-  "fr": "Avalanche du Colorado"
+  "default": "New York Rangers",
+  "fr": "Rangers de New York"
  },
  "teamCommonName": {
-  "default": "Avalanche"
+  "default": "Rangers"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Colorado",
-  "fr": "du Colorado"
+  "default": "New York",
+  "fr": "de New York"
  },
  "firstName": {
-  "default": "Ilya"
+  "default": "Vladimir"
  },
  "lastName": {
-  "default": "Nabokov"
+  "default": "Tarasenko"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
- "sweaterNumber": 30,
- "position": "G",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484996.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8484996.jpg",
- "heightInInches": 72,
- "heightInCentimeters": 183,
- "weightInPounds": 179,
- "weightInKilograms": 81,
- "birthDate": "2003-03-27",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+ "sweaterNumber": 91,
+ "position": "R",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8475765.jpg",
+ "heightInInches": 73,
+ "heightInCentimeters": 185,
+ "weightInPounds": 219,
+ "weightInKilograms": 99,
+ "birthDate": "1991-12-13",
  "birthCity": {
-  "default": "Kasli"
+  "default": "Yaroslavl",
+  "cs": "Jaroslavl",
+  "fi": "Jaroslavl",
+  "sk": "Jaroslavl"
  },
  "birthCountry": "RUS",
  "shootsCatches": "L",
  "draftDetails": {
-  "year": 2024,
-  "teamAbbrev": "COL",
-  "round": 2,
-  "pickInRound": 6,
-  "overallPick": 38
+  "year": 2010,
+  "teamAbbrev": "STL",
+  "round": 1,
+  "pickInRound": 16,
+  "overallPick": 16
  },
- "playerSlug": "ilya-nabokov-8484996",
+ "playerSlug": "vladimir-tarasenko-8475765",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
+    "assists": 0,
+    "gameWinningGoals": 0,
     "gamesPlayed": 1,
-    "goalsAgainstAvg": 0.923077,
-    "losses": 0,
-    "otLosses": 0,
-    "savePctg": 0.964286,
-    "shutouts": 0,
-    "wins": 1
+    "goals": 0,
+    "otGoals": 0,
+    "pim": 0,
+    "plusMinus": -4,
+    "points": 0,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.0,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 1
    },
    "career": {
-    "gamesPlayed": 1,
-    "goalsAgainstAvg": 0.923076,
-    "losses": 0,
-    "otLosses": 0,
-    "savePctg": 0.964286,
-    "shutouts": 0,
-    "wins": 1
+    "assists": 382,
+    "gameWinningGoals": 55,
+    "gamesPlayed": 907,
+    "goals": 327,
+    "otGoals": 12,
+    "pim": 213,
+    "plusMinus": 46,
+    "points": 709,
+    "powerPlayGoals": 75,
+    "powerPlayPoints": 189,
+    "shootingPctg": 0.1276,
+    "shorthandedGoals": 1,
+    "shorthandedPoints": 2,
+    "shots": 2561
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 0,
-   "gamesPlayed": 1,
-   "gamesStarted": 1,
-   "goals": 0,
-   "goalsAgainst": 1,
-   "goalsAgainstAvg": 0.923076,
-   "losses": 0,
-   "otLosses": 0,
-   "pim": 0,
-   "savePctg": 0.964286,
-   "shotsAgainst": 28,
-   "shutouts": 0,
-   "timeOnIce": "65:00",
-   "wins": 1
+   "assists": 382,
+   "avgToi": "16:52",
+   "faceoffWinningPctg": 0.409,
+   "gameWinningGoals": 55,
+   "gamesPlayed": 907,
+   "goals": 327,
+   "otGoals": 12,
+   "pim": 213,
+   "plusMinus": 46,
+   "points": 709,
+   "powerPlayGoals": 75,
+   "powerPlayPoints": 189,
+   "shootingPctg": 0.1276,
+   "shorthandedGoals": 1,
+   "shorthandedPoints": 2,
+   "shots": 2561
+  },
+  "playoffs": {
+   "assists": 27,
+   "avgToi": "16:47",
+   "faceoffWinningPctg": 0.14279999999999998,
+   "gameWinningGoals": 8,
+   "gamesPlayed": 132,
+   "goals": 51,
+   "otGoals": 0,
+   "pim": 12,
+   "plusMinus": -17,
+   "points": 78,
+   "powerPlayGoals": 15,
+   "powerPlayPoints": 26,
+   "shootingPctg": 0.13970000000000002,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 1,
+   "shots": 365
   }
  },
  "shopLink": "#TODO",
@@ -92,98 +129,150 @@
  "watchLink": "#TODO",
  "last5Games": [
   {
-   "decision": "W",
+   "assists": 0,
    "gameDate": "2026-12-07",
-   "gameId": 2026020482,
+   "gameId": 2026020484,
    "gameTypeId": 2,
-   "gamesStarted": 1,
-   "goalsAgainst": 1,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "NYI",
-   "penaltyMins": 0,
-   "savePctg": 0.964286,
-   "shotsAgainst": 28,
-   "teamAbbrev": "COL",
-   "toi": "65:00"
+   "goals": 0,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "NJD",
+   "pim": 0,
+   "plusMinus": -4,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 26,
+   "shorthandedGoals": 0,
+   "shots": 1,
+   "teamAbbrev": "NYR",
+   "toi": "18:01"
   }
  ],
  "seasonTotals": [
   {
-   "gameTypeId": 2,
-   "gamesPlayed": 2,
-   "goalsAgainst": 9,
-   "leagueAbbrev": "Russia U17",
-   "savePctg": 0.824,
-   "season": 20182019,
-   "sequence": 92348,
-   "shotsAgainst": 51,
-   "teamName": {
-    "default": "Metallurg Magnitogorsk U17"
-   }
-  },
-  {
+   "assists": 4,
+   "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gamesPlayed": 17,
-   "goalsAgainst": 40,
-   "leagueAbbrev": "Russia U16",
-   "savePctg": 0.908,
-   "season": 20182019,
-   "sequence": 199607,
-   "shotsAgainst": 434,
+   "goals": 6,
+   "leagueAbbrev": "Russia-3",
+   "pim": 2,
+   "points": 10,
+   "season": 20072008,
+   "sequence": 1,
    "teamName": {
-    "default": "Metallurg Magnitogorsk U16"
+    "default": "Novosibirsk 2"
    }
   },
   {
+   "assists": 3,
+   "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
-   "gamesPlayed": 2,
-   "goalsAgainst": 1,
-   "goalsAgainstAvg": 2.26,
-   "leagueAbbrev": "MHL",
-   "losses": 0,
-   "otLosses": 0,
-   "savePctg": 0.917,
-   "season": 20192020,
-   "sequence": 49662,
-   "shotsAgainst": 12,
-   "shutouts": 0,
+   "gamesPlayed": 38,
+   "goals": 7,
+   "leagueAbbrev": "Rus-KHL",
+   "pim": 2,
+   "points": 10,
+   "season": 20082009,
+   "sequence": 2,
    "teamName": {
-    "default": "Stalnye Lisy Magnitogorsk"
+    "default": "Novosibirsk"
+   }
+  },
+  {
+   "assists": 7,
+   "faceoffWinningPctg": 0.0,
+   "gameTypeId": 2,
+   "gamesPlayed": 7,
+   "goals": 8,
+   "leagueAbbrev": "WJ18-A",
+   "pim": 6,
+   "points": 15,
+   "season": 20082009,
+   "sequence": 3,
+   "teamCommonName": {
+    "default": "Russia",
+    "cs": "Rusko",
+    "de": "Russland",
+    "fi": "Venäjä",
+    "fr": "Russie",
+    "sk": "Rusko",
+    "sv": "Ryssland"
    },
-   "timeOnIce": "26:33",
-   "wins": 0
+   "teamName": {
+    "default": "Russia",
+    "cs": "Rusko",
+    "de": "Russland",
+    "fi": "Venäjä",
+    "fr": "Russie",
+    "sk": "Rusko",
+    "sv": "Ryssland"
+   }
+  }
+ ],
+ "awards": [
+  {
+   "trophy": {
+    "default": "Stanley Cup",
+    "fr": "Coupe Stanley"
+   },
+   "seasons": [
+    {
+     "assists": 4,
+     "blockedShots": 19,
+     "gameTypeId": 3,
+     "gamesPlayed": 24,
+     "goals": 5,
+     "hits": 46,
+     "pim": 2,
+     "plusMinus": 4,
+     "points": 9,
+     "seasonId": 20232024
+    },
+    {
+     "assists": 6,
+     "blockedShots": 8,
+     "gameTypeId": 3,
+     "gamesPlayed": 26,
+     "goals": 11,
+     "hits": 50,
+     "pim": 4,
+     "plusMinus": -5,
+     "points": 17,
+     "seasonId": 20182019
+    }
+   ]
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8481550,
+   "playerId": 8477416,
    "lastName": {
-    "default": "Beckman"
+    "default": "Bjorkstrand"
    },
    "firstName": {
-    "default": "Adam"
+    "default": "Oliver"
    },
-   "playerSlug": "adam-beckman-8481550"
+   "playerSlug": "oliver-bjorkstrand-8477416"
   },
   {
-   "playerId": 8478406,
+   "playerId": 8482877,
    "lastName": {
-    "default": "Blackwood"
+    "default": "Chmelar"
    },
    "firstName": {
-    "default": "Mackenzie"
+    "default": "Jaroslav"
    },
-   "playerSlug": "mackenzie-blackwood-8478406"
+   "playerSlug": "jaroslav-chmelar-8482877"
   },
   {
-   "playerId": 8470613,
+   "playerId": 8482157,
    "lastName": {
-    "default": "Burns"
+    "default": "Cuylle"
    },
    "firstName": {
-    "default": "Brent"
+    "default": "Will"
    },
-   "playerSlug": "brent-burns-8470613"
+   "playerSlug": "will-cuylle-8482157"
   }
  ]
 }
