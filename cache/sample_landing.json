@@ -1,5 +1,5 @@
 {
- "playerId": 8475765,
+ "playerId": 8477320,
  "isActive": true,
  "currentTeamId": 3,
  "currentTeamAbbrev": "NYR",
@@ -15,38 +15,35 @@
   "fr": "de New York"
  },
  "firstName": {
-  "default": "Vladimir"
+  "default": "Anton"
  },
  "lastName": {
-  "default": "Tarasenko"
+  "default": "Blidh"
  },
  "badges": [],
  "teamLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
- "sweaterNumber": 91,
- "position": "R",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8475765.jpg",
+ "sweaterNumber": 25,
+ "position": "L",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8477320.jpg",
  "heightInInches": 73,
  "heightInCentimeters": 185,
- "weightInPounds": 219,
- "weightInKilograms": 99,
- "birthDate": "1991-12-13",
+ "weightInPounds": 197,
+ "weightInKilograms": 89,
+ "birthDate": "1995-03-14",
  "birthCity": {
-  "default": "Yaroslavl",
-  "cs": "Jaroslavl",
-  "fi": "Jaroslavl",
-  "sk": "Jaroslavl"
+  "default": "Molnlycke"
  },
- "birthCountry": "RUS",
+ "birthCountry": "SWE",
  "shootsCatches": "L",
  "draftDetails": {
-  "year": 2010,
-  "teamAbbrev": "STL",
-  "round": 1,
-  "pickInRound": 16,
-  "overallPick": 16
+  "year": 2013,
+  "teamAbbrev": "BOS",
+  "round": 6,
+  "pickInRound": 29,
+  "overallPick": 180
  },
- "playerSlug": "vladimir-tarasenko-8475765",
+ "playerSlug": "anton-blidh-8477320",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -59,7 +56,7 @@
     "goals": 0,
     "otGoals": 0,
     "pim": 0,
-    "plusMinus": -4,
+    "plusMinus": 0,
     "points": 0,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
@@ -69,59 +66,41 @@
     "shots": 1
    },
    "career": {
-    "assists": 382,
-    "gameWinningGoals": 55,
-    "gamesPlayed": 907,
-    "goals": 327,
-    "otGoals": 12,
-    "pim": 213,
-    "plusMinus": 46,
-    "points": 709,
-    "powerPlayGoals": 75,
-    "powerPlayPoints": 189,
-    "shootingPctg": 0.1276,
-    "shorthandedGoals": 1,
-    "shorthandedPoints": 2,
-    "shots": 2561
+    "assists": 9,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 90,
+    "goals": 4,
+    "otGoals": 0,
+    "pim": 43,
+    "plusMinus": -13,
+    "points": 13,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.0454,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 88
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 382,
-   "avgToi": "16:52",
-   "faceoffWinningPctg": 0.409,
-   "gameWinningGoals": 55,
-   "gamesPlayed": 907,
-   "goals": 327,
-   "otGoals": 12,
-   "pim": 213,
-   "plusMinus": 46,
-   "points": 709,
-   "powerPlayGoals": 75,
-   "powerPlayPoints": 189,
-   "shootingPctg": 0.1276,
-   "shorthandedGoals": 1,
-   "shorthandedPoints": 2,
-   "shots": 2561
-  },
-  "playoffs": {
-   "assists": 27,
-   "avgToi": "16:47",
-   "faceoffWinningPctg": 0.14279999999999998,
-   "gameWinningGoals": 8,
-   "gamesPlayed": 132,
-   "goals": 51,
+   "assists": 9,
+   "avgToi": "9:34",
+   "faceoffWinningPctg": 0.1,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 90,
+   "goals": 4,
    "otGoals": 0,
-   "pim": 12,
-   "plusMinus": -17,
-   "points": 78,
-   "powerPlayGoals": 15,
-   "powerPlayPoints": 26,
-   "shootingPctg": 0.13970000000000002,
+   "pim": 43,
+   "plusMinus": -13,
+   "points": 13,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "shootingPctg": 0.0454,
    "shorthandedGoals": 0,
-   "shorthandedPoints": 1,
-   "shots": 365
+   "shorthandedPoints": 0,
+   "shots": 88
   }
  },
  "shopLink": "#TODO",
@@ -130,117 +109,66 @@
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-12-07",
-   "gameId": 2026020484,
+   "gameDate": "2026-12-08",
+   "gameId": 2026020490,
    "gameTypeId": 2,
    "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "NJD",
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "CAR",
    "pim": 0,
-   "plusMinus": -4,
+   "plusMinus": 0,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 26,
+   "shifts": 12,
    "shorthandedGoals": 0,
    "shots": 1,
    "teamAbbrev": "NYR",
-   "toi": "18:01"
+   "toi": "9:50"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 4,
-   "faceoffWinningPctg": 0.0,
+   "assists": 3,
    "gameTypeId": 2,
-   "gamesPlayed": 17,
-   "goals": 6,
-   "leagueAbbrev": "Russia-3",
-   "pim": 2,
-   "points": 10,
-   "season": 20072008,
+   "gamesPlayed": 8,
+   "goals": 0,
+   "leagueAbbrev": "U16 SM",
+   "pim": 6,
+   "plusMinus": 0,
+   "points": 3,
+   "season": 20092010,
+   "sequence": 43301,
+   "teamName": {
+    "default": "Frölunda HC U16"
+   }
+  },
+  {
+   "assists": 1,
+   "gameTypeId": 2,
+   "gamesPlayed": 12,
+   "goals": 2,
+   "leagueAbbrev": "Swe-U18",
+   "pim": 8,
+   "points": 3,
+   "season": 20102011,
    "sequence": 1,
    "teamName": {
-    "default": "Novosibirsk 2"
+    "default": "Frolunda U18"
    }
   },
   {
-   "assists": 3,
-   "faceoffWinningPctg": 0.0,
-   "gameTypeId": 2,
-   "gamesPlayed": 38,
-   "goals": 7,
-   "leagueAbbrev": "Rus-KHL",
-   "pim": 2,
-   "points": 10,
-   "season": 20082009,
-   "sequence": 2,
+   "assists": 0,
+   "gameTypeId": 3,
+   "gamesPlayed": 1,
+   "goals": 0,
+   "leagueAbbrev": "Swe-U18",
+   "pim": 25,
+   "points": 0,
+   "season": 20102011,
+   "sequence": 1,
    "teamName": {
-    "default": "Novosibirsk"
+    "default": "Frolunda U18"
    }
-  },
-  {
-   "assists": 7,
-   "faceoffWinningPctg": 0.0,
-   "gameTypeId": 2,
-   "gamesPlayed": 7,
-   "goals": 8,
-   "leagueAbbrev": "WJ18-A",
-   "pim": 6,
-   "points": 15,
-   "season": 20082009,
-   "sequence": 3,
-   "teamCommonName": {
-    "default": "Russia",
-    "cs": "Rusko",
-    "de": "Russland",
-    "fi": "Venäjä",
-    "fr": "Russie",
-    "sk": "Rusko",
-    "sv": "Ryssland"
-   },
-   "teamName": {
-    "default": "Russia",
-    "cs": "Rusko",
-    "de": "Russland",
-    "fi": "Venäjä",
-    "fr": "Russie",
-    "sk": "Rusko",
-    "sv": "Ryssland"
-   }
-  }
- ],
- "awards": [
-  {
-   "trophy": {
-    "default": "Stanley Cup",
-    "fr": "Coupe Stanley"
-   },
-   "seasons": [
-    {
-     "assists": 4,
-     "blockedShots": 19,
-     "gameTypeId": 3,
-     "gamesPlayed": 24,
-     "goals": 5,
-     "hits": 46,
-     "pim": 2,
-     "plusMinus": 4,
-     "points": 9,
-     "seasonId": 20232024
-    },
-    {
-     "assists": 6,
-     "blockedShots": 8,
-     "gameTypeId": 3,
-     "gamesPlayed": 26,
-     "goals": 11,
-     "hits": 50,
-     "pim": 4,
-     "plusMinus": -5,
-     "points": 17,
-     "seasonId": 20182019
-    }
-   ]
   }
  ],
  "currentTeamRoster": [
@@ -255,6 +183,16 @@
    "playerSlug": "oliver-bjorkstrand-8477416"
   },
   {
+   "playerId": 8477320,
+   "lastName": {
+    "default": "Blidh"
+   },
+   "firstName": {
+    "default": "Anton"
+   },
+   "playerSlug": "anton-blidh-8477320"
+  },
+  {
    "playerId": 8482877,
    "lastName": {
     "default": "Chmelar"
@@ -263,16 +201,6 @@
     "default": "Jaroslav"
    },
    "playerSlug": "jaroslav-chmelar-8482877"
-  },
-  {
-   "playerId": 8482157,
-   "lastName": {
-    "default": "Cuylle"
-   },
-   "firstName": {
-    "default": "Will"
-   },
-   "playerSlug": "will-cuylle-8482157"
   }
  ]
 }
