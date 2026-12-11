@@ -1,49 +1,52 @@
 {
- "playerId": 8482762,
+ "playerId": 8479580,
  "isActive": true,
- "currentTeamId": 17,
- "currentTeamAbbrev": "DET",
+ "currentTeamId": 30,
+ "currentTeamAbbrev": "MIN",
  "fullTeamName": {
-  "default": "Detroit Red Wings",
-  "fr": "Red Wings de Detroit"
+  "default": "Minnesota Wild",
+  "fr": "Wild du Minnesota"
  },
  "teamCommonName": {
-  "default": "Red Wings"
+  "default": "Wild"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Detroit",
-  "fr": "de Detroit"
+  "default": "Minnesota",
+  "fr": "du Minnesota"
  },
  "firstName": {
-  "default": "Simon"
+  "default": "Dylan"
  },
  "lastName": {
-  "default": "Edvinsson"
+  "default": "Gambrell"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
- "sweaterNumber": 77,
- "position": "D",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482762.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8482762.jpg",
- "heightInInches": 78,
- "heightInCentimeters": 198,
- "weightInPounds": 222,
- "weightInKilograms": 101,
- "birthDate": "2003-02-05",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+ "sweaterNumber": 23,
+ "position": "C",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8479580.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8479580.jpg",
+ "heightInInches": 72,
+ "heightInCentimeters": 183,
+ "weightInPounds": 191,
+ "weightInKilograms": 87,
+ "birthDate": "1996-08-26",
  "birthCity": {
-  "default": "Kungsbacka"
+  "default": "Bonney Lake"
  },
- "birthCountry": "SWE",
- "shootsCatches": "L",
+ "birthStateProvince": {
+  "default": "Washington"
+ },
+ "birthCountry": "USA",
+ "shootsCatches": "R",
  "draftDetails": {
-  "year": 2021,
-  "teamAbbrev": "DET",
-  "round": 1,
-  "pickInRound": 6,
-  "overallPick": 6
+  "year": 2016,
+  "teamAbbrev": "SJS",
+  "round": 2,
+  "pickInRound": 30,
+  "overallPick": 60
  },
- "playerSlug": "simon-edvinsson-8482762",
+ "playerSlug": "dylan-gambrell-8479580",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -56,50 +59,69 @@
     "goals": 0,
     "otGoals": 0,
     "pim": 0,
-    "plusMinus": -1,
+    "plusMinus": 0,
     "points": 0,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
     "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 3
+    "shots": 0
    },
    "career": {
-    "assists": 41,
-    "gameWinningGoals": 5,
-    "gamesPlayed": 176,
-    "goals": 19,
-    "otGoals": 2,
-    "pim": 158,
-    "plusMinus": 16,
-    "points": 60,
+    "assists": 23,
+    "gameWinningGoals": 2,
+    "gamesPlayed": 234,
+    "goals": 17,
+    "otGoals": 0,
+    "pim": 79,
+    "plusMinus": -28,
+    "points": 40,
     "powerPlayGoals": 0,
     "powerPlayPoints": 1,
-    "shootingPctg": 0.0974,
-    "shorthandedGoals": 0,
-    "shorthandedPoints": 2,
-    "shots": 195
+    "shootingPctg": 0.08410000000000001,
+    "shorthandedGoals": 2,
+    "shorthandedPoints": 4,
+    "shots": 202
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 41,
-   "avgToi": "21:09",
-   "gameWinningGoals": 5,
-   "gamesPlayed": 176,
-   "goals": 19,
-   "otGoals": 2,
-   "pim": 158,
-   "plusMinus": 16,
-   "points": 60,
+   "assists": 23,
+   "avgToi": "12:34",
+   "faceoffWinningPctg": 0.46259999999999996,
+   "gameWinningGoals": 2,
+   "gamesPlayed": 234,
+   "goals": 17,
+   "otGoals": 0,
+   "pim": 79,
+   "plusMinus": -28,
+   "points": 40,
    "powerPlayGoals": 0,
    "powerPlayPoints": 1,
-   "shootingPctg": 0.0974,
+   "shootingPctg": 0.08410000000000001,
+   "shorthandedGoals": 2,
+   "shorthandedPoints": 4,
+   "shots": 202
+  },
+  "playoffs": {
+   "assists": 0,
+   "avgToi": "9:45",
+   "faceoffWinningPctg": 0.4,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 2,
+   "goals": 1,
+   "otGoals": 0,
+   "pim": 2,
+   "plusMinus": 0,
+   "points": 1,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "shootingPctg": 0.3333,
    "shorthandedGoals": 0,
-   "shorthandedPoints": 2,
-   "shots": 195
+   "shorthandedPoints": 0,
+   "shots": 3
   }
  },
  "shopLink": "#TODO",
@@ -108,97 +130,100 @@
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-12-09",
-   "gameId": 2026020496,
+   "gameDate": "2026-12-10",
+   "gameId": 2026020505,
    "gameTypeId": 2,
    "goals": 0,
    "homeRoadFlag": "R",
-   "opponentAbbrev": "NJD",
+   "opponentAbbrev": "CBJ",
    "pim": 0,
-   "plusMinus": -1,
+   "plusMinus": 0,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 25,
+   "shifts": 14,
    "shorthandedGoals": 0,
-   "shots": 3,
-   "teamAbbrev": "DET",
-   "toi": "20:34"
+   "shots": 0,
+   "teamAbbrev": "MIN",
+   "toi": "10:36"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 1,
+   "assists": 21,
    "gameTypeId": 2,
-   "gamesPlayed": 6,
-   "goals": 0,
-   "leagueAbbrev": "WSI U12",
-   "pim": 0,
-   "points": 1,
-   "season": 20142015,
-   "sequence": 11,
+   "gamesPlayed": 40,
+   "goals": 21,
+   "leagueAbbrev": "T1EHL U16",
+   "pim": 12,
+   "plusMinus": 0,
+   "points": 42,
+   "season": 20112012,
+   "sequence": 96518,
    "teamName": {
-    "default": "Sweden Selects U12"
+    "default": "Colorado Thunderbirds  U16"
    }
   },
   {
-   "assists": 0,
+   "assists": 18,
    "gameTypeId": 2,
-   "gamesPlayed": 1,
-   "goals": 0,
-   "leagueAbbrev": "U16 Div.2",
-   "pim": 0,
-   "points": 0,
-   "season": 20152016,
-   "sequence": 11,
+   "gamesPlayed": 58,
+   "goals": 9,
+   "leagueAbbrev": "USHL",
+   "pim": 14,
+   "plusMinus": 14,
+   "points": 27,
+   "season": 20122013,
+   "sequence": 11658,
    "teamName": {
-    "default": "Hanhals IF U16 3"
+    "default": "Dubuque Fighting Saints"
    }
   },
   {
-   "assists": 0,
-   "gameTypeId": 2,
-   "gamesPlayed": 6,
-   "goals": 1,
-   "leagueAbbrev": "WSI U13",
+   "assists": 2,
+   "gameTypeId": 3,
+   "gamesPlayed": 9,
+   "goals": 0,
+   "leagueAbbrev": "USHL",
    "pim": 0,
-   "points": 1,
-   "season": 20152016,
-   "sequence": 12,
+   "plusMinus": 2,
+   "points": 2,
+   "season": 20122013,
+   "sequence": 11,
    "teamName": {
-    "default": "Sweden Selects U13"
+    "default": "Dubuque Fighting Saints"
    }
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8478891,
+   "playerId": 8474567,
    "lastName": {
-    "default": "Appleton"
+    "default": "Bogosian"
    },
    "firstName": {
-    "default": "Mason"
+    "default": "Zach"
    },
-   "playerSlug": "mason-appleton-8478891"
+   "playerSlug": "zach-bogosian-8474567"
   },
   {
-   "playerId": 8478042,
+   "playerId": 8481557,
    "lastName": {
-    "default": "Arvidsson"
+    "default": "Boldy"
    },
    "firstName": {
-    "default": "Viktor"
+    "default": "Matt"
    },
-   "playerSlug": "viktor-arvidsson-8478042"
+   "playerSlug": "matt-boldy-8481557"
   },
   {
-   "playerId": 8484794,
+   "playerId": 8481553,
    "lastName": {
-    "default": "Brandsegg-Nygård"
+    "default": "Brink"
    },
    "firstName": {
-    "default": "Michael"
+    "default": "Bobby"
    },
-   "playerSlug": "michael-brandsegg-nygård-8484794"
+   "playerSlug": "bobby-brink-8481553"
   }
  ]
 }
