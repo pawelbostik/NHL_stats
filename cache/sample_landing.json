@@ -1,49 +1,57 @@
 {
- "playerId": 8484168,
+ "playerId": 8479423,
  "isActive": true,
- "currentTeamId": 55,
- "currentTeamAbbrev": "SEA",
+ "currentTeamId": 20,
+ "currentTeamAbbrev": "CGY",
  "fullTeamName": {
-  "default": "Seattle Kraken",
-  "fr": "Kraken de Seattle"
+  "default": "Calgary Flames",
+  "fr": "Flames de Calgary"
  },
  "teamCommonName": {
-  "default": "Kraken"
+  "default": "Flames"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Seattle",
-  "fr": "de Seattle"
+  "default": "Calgary",
+  "fr": "de Calgary"
  },
  "firstName": {
-  "default": "Oscar"
+  "default": "Alex",
+  "cs": "Alexander",
+  "de": "Alexander",
+  "fi": "Alexander",
+  "sk": "Alexander",
+  "sv": "Alexander"
  },
  "lastName": {
-  "default": "Fisker Molgaard"
+  "default": "Nylander"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
- "sweaterNumber": 78,
- "position": "C",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484168.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8484168.jpg",
- "heightInInches": 72,
- "heightInCentimeters": 183,
- "weightInPounds": 182,
- "weightInKilograms": 83,
- "birthDate": "2005-02-18",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+ "sweaterNumber": 93,
+ "position": "L",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8479423.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8479423.jpg",
+ "heightInInches": 73,
+ "heightInCentimeters": 185,
+ "weightInPounds": 205,
+ "weightInKilograms": 93,
+ "birthDate": "1998-03-02",
  "birthCity": {
-  "default": "Hjørring"
+  "default": "Calgary"
  },
- "birthCountry": "DNK",
- "shootsCatches": "L",
+ "birthStateProvince": {
+  "default": "Alberta"
+ },
+ "birthCountry": "CAN",
+ "shootsCatches": "R",
  "draftDetails": {
-  "year": 2023,
-  "teamAbbrev": "SEA",
-  "round": 2,
-  "pickInRound": 20,
-  "overallPick": 52
+  "year": 2016,
+  "teamAbbrev": "BUF",
+  "round": 1,
+  "pickInRound": 8,
+  "overallPick": 8
  },
- "playerSlug": "oscar-fisker-molgaard-8484168",
+ "playerSlug": "alexander-nylander-8479423",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -63,44 +71,61 @@
     "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 0
+    "shots": 1
    },
    "career": {
-    "assists": 2,
-    "gameWinningGoals": 0,
-    "gamesPlayed": 13,
-    "goals": 0,
+    "assists": 24,
+    "gameWinningGoals": 3,
+    "gamesPlayed": 127,
+    "goals": 25,
     "otGoals": 0,
-    "pim": 2,
-    "plusMinus": 2,
-    "points": 2,
-    "powerPlayGoals": 0,
-    "powerPlayPoints": 0,
-    "shootingPctg": 0.0,
+    "pim": 30,
+    "plusMinus": -13,
+    "points": 49,
+    "powerPlayGoals": 3,
+    "powerPlayPoints": 5,
+    "shootingPctg": 0.1225,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 6
+    "shots": 204
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 2,
-   "avgToi": "9:14",
-   "faceoffWinningPctg": 0.4473,
+   "assists": 24,
+   "avgToi": "13:00",
+   "faceoffWinningPctg": 0.4081,
+   "gameWinningGoals": 3,
+   "gamesPlayed": 127,
+   "goals": 25,
+   "otGoals": 0,
+   "pim": 30,
+   "plusMinus": -13,
+   "points": 49,
+   "powerPlayGoals": 3,
+   "powerPlayPoints": 5,
+   "shootingPctg": 0.1225,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 204
+  },
+  "playoffs": {
+   "assists": 0,
+   "avgToi": "10:48",
    "gameWinningGoals": 0,
-   "gamesPlayed": 13,
+   "gamesPlayed": 8,
    "goals": 0,
    "otGoals": 0,
    "pim": 2,
-   "plusMinus": 2,
-   "points": 2,
+   "plusMinus": -4,
+   "points": 0,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
    "shootingPctg": 0.0,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 6
+   "shots": 11
   }
  },
  "shopLink": "#TODO",
@@ -109,98 +134,99 @@
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-12-10",
-   "gameId": 2026020509,
+   "gameDate": "2026-12-11",
+   "gameId": 2026020511,
    "gameTypeId": 2,
    "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "WSH",
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "PHI",
    "pim": 0,
    "plusMinus": -1,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 16,
+   "shifts": 18,
    "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "SEA",
-   "toi": "11:35"
+   "shots": 1,
+   "teamAbbrev": "CGY",
+   "toi": "12:11"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 21,
+   "assists": 1,
    "gameTypeId": 2,
-   "gamesPlayed": 18,
-   "goals": 10,
-   "leagueAbbrev": "Denmark U17",
+   "gamesPlayed": 8,
+   "goals": 1,
+   "leagueAbbrev": "TV-Pucken",
    "pim": 0,
-   "points": 31,
-   "season": 20192020,
+   "plusMinus": 5,
+   "points": 2,
+   "season": 20122013,
    "sequence": 11,
    "teamName": {
-    "default": "Frederikshavn U17"
+    "default": "Stockholm Nord"
    }
   },
   {
-   "assists": 7,
+   "assists": 11,
    "gameTypeId": 2,
-   "gamesPlayed": 9,
-   "goals": 0,
-   "leagueAbbrev": "Denmark U20",
-   "pim": 2,
-   "points": 7,
-   "season": 20192020,
+   "gamesPlayed": 23,
+   "goals": 8,
+   "leagueAbbrev": "U16 Div.1",
+   "pim": 8,
+   "points": 19,
+   "season": 20122013,
    "sequence": 12,
    "teamName": {
-    "default": "Frederikshavn U20"
+    "default": "SDE HF U16"
    }
   },
   {
-   "assists": 0,
-   "gameTypeId": 2,
-   "gamesPlayed": 2,
-   "goals": 0,
-   "leagueAbbrev": "YOG",
+   "assists": 1,
+   "gameTypeId": 3,
+   "gamesPlayed": 8,
+   "goals": 1,
+   "leagueAbbrev": "TV-Pucken",
    "pim": 0,
-   "plusMinus": -5,
-   "points": 0,
-   "season": 20192020,
-   "sequence": 13,
+   "plusMinus": 5,
+   "points": 2,
+   "season": 20122013,
+   "sequence": 134601,
    "teamName": {
-    "default": "Denmark U16"
+    "default": "Stockholm Nord"
    }
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8482665,
+   "playerId": 8474150,
    "lastName": {
-    "default": "Beniers"
+    "default": "Backlund"
    },
    "firstName": {
-    "default": "Matty"
+    "default": "Mikael"
    },
-   "playerSlug": "matty-beniers-8482665"
+   "playerSlug": "mikael-backlund-8474150"
   },
   {
-   "playerId": 8484800,
+   "playerId": 8480860,
    "lastName": {
-    "default": "Catton"
+    "default": "Bahl"
    },
    "firstName": {
-    "default": "Berkly"
+    "default": "Kevin"
    },
-   "playerSlug": "berkly-catton-8484800"
+   "playerSlug": "kevin-bahl-8480860"
   },
   {
-   "playerId": 8478916,
+   "playerId": 8484154,
    "lastName": {
-    "default": "Daccord"
+    "default": "Castagna"
    },
    "firstName": {
-    "default": "Joey"
+    "default": "Jonathan"
    },
-   "playerSlug": "joey-daccord-8478916"
+   "playerSlug": "jonathan-castagna-8484154"
   }
  ]
 }
