@@ -1,57 +1,49 @@
 {
- "playerId": 8479423,
+ "playerId": 8484497,
  "isActive": true,
- "currentTeamId": 20,
- "currentTeamAbbrev": "CGY",
+ "currentTeamId": 21,
+ "currentTeamAbbrev": "COL",
  "fullTeamName": {
-  "default": "Calgary Flames",
-  "fr": "Flames de Calgary"
+  "default": "Colorado Avalanche",
+  "fr": "Avalanche du Colorado"
  },
  "teamCommonName": {
-  "default": "Flames"
+  "default": "Avalanche"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Calgary",
-  "fr": "de Calgary"
+  "default": "Colorado",
+  "fr": "du Colorado"
  },
  "firstName": {
-  "default": "Alex",
-  "cs": "Alexander",
-  "de": "Alexander",
-  "fi": "Alexander",
-  "sk": "Alexander",
-  "sv": "Alexander"
+  "default": "Maros"
  },
  "lastName": {
-  "default": "Nylander"
+  "default": "Jedlicka"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
- "sweaterNumber": 93,
- "position": "L",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8479423.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8479423.jpg",
- "heightInInches": 73,
- "heightInCentimeters": 185,
- "weightInPounds": 205,
- "weightInKilograms": 93,
- "birthDate": "1998-03-02",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+ "sweaterNumber": 55,
+ "position": "C",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484497.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8484497.jpg",
+ "heightInInches": 74,
+ "heightInCentimeters": 188,
+ "weightInPounds": 194,
+ "weightInKilograms": 88,
+ "birthDate": "2002-10-23",
  "birthCity": {
-  "default": "Calgary"
+  "default": "Trnava"
  },
- "birthStateProvince": {
-  "default": "Alberta"
- },
- "birthCountry": "CAN",
- "shootsCatches": "R",
+ "birthCountry": "SVK",
+ "shootsCatches": "L",
  "draftDetails": {
-  "year": 2016,
-  "teamAbbrev": "BUF",
-  "round": 1,
-  "pickInRound": 8,
-  "overallPick": 8
+  "year": 2023,
+  "teamAbbrev": "COL",
+  "round": 7,
+  "pickInRound": 27,
+  "overallPick": 219
  },
- "playerSlug": "alexander-nylander-8479423",
+ "playerSlug": "maros-jedlicka-8484497",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -64,169 +56,115 @@
     "goals": 0,
     "otGoals": 0,
     "pim": 0,
-    "plusMinus": -1,
+    "plusMinus": 0,
     "points": 0,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
     "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 1
-   },
-   "career": {
-    "assists": 24,
-    "gameWinningGoals": 3,
-    "gamesPlayed": 127,
-    "goals": 25,
-    "otGoals": 0,
-    "pim": 30,
-    "plusMinus": -13,
-    "points": 49,
-    "powerPlayGoals": 3,
-    "powerPlayPoints": 5,
-    "shootingPctg": 0.1225,
-    "shorthandedGoals": 0,
-    "shorthandedPoints": 0,
-    "shots": 204
+    "shots": 0
    }
   }
  },
- "careerTotals": {
-  "regularSeason": {
-   "assists": 24,
-   "avgToi": "13:00",
-   "faceoffWinningPctg": 0.4081,
-   "gameWinningGoals": 3,
-   "gamesPlayed": 127,
-   "goals": 25,
-   "otGoals": 0,
-   "pim": 30,
-   "plusMinus": -13,
-   "points": 49,
-   "powerPlayGoals": 3,
-   "powerPlayPoints": 5,
-   "shootingPctg": 0.1225,
-   "shorthandedGoals": 0,
-   "shorthandedPoints": 0,
-   "shots": 204
-  },
-  "playoffs": {
-   "assists": 0,
-   "avgToi": "10:48",
-   "gameWinningGoals": 0,
-   "gamesPlayed": 8,
-   "goals": 0,
-   "otGoals": 0,
-   "pim": 2,
-   "plusMinus": -4,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "powerPlayPoints": 0,
-   "shootingPctg": 0.0,
-   "shorthandedGoals": 0,
-   "shorthandedPoints": 0,
-   "shots": 11
-  }
- },
+ "careerTotals": {},
  "shopLink": "#TODO",
  "twitterLink": "#TODO",
  "watchLink": "#TODO",
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-12-11",
-   "gameId": 2026020511,
+   "gameDate": "2026-12-12",
+   "gameId": 2026020524,
    "gameTypeId": 2,
    "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "PHI",
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "WSH",
    "pim": 0,
-   "plusMinus": -1,
+   "plusMinus": 0,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 18,
+   "shifts": 9,
    "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "CGY",
-   "toi": "12:11"
+   "shots": 0,
+   "teamAbbrev": "COL",
+   "toi": "5:29"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 1,
+   "assists": 3,
    "gameTypeId": 2,
-   "gamesPlayed": 8,
+   "gamesPlayed": 9,
    "goals": 1,
-   "leagueAbbrev": "TV-Pucken",
+   "leagueAbbrev": "WSI U14",
    "pim": 0,
-   "plusMinus": 5,
-   "points": 2,
-   "season": 20122013,
+   "points": 4,
+   "season": 20142015,
    "sequence": 11,
    "teamName": {
-    "default": "Stockholm Nord"
-   }
-  },
-  {
-   "assists": 11,
-   "gameTypeId": 2,
-   "gamesPlayed": 23,
-   "goals": 8,
-   "leagueAbbrev": "U16 Div.1",
-   "pim": 8,
-   "points": 19,
-   "season": 20122013,
-   "sequence": 12,
-   "teamName": {
-    "default": "SDE HF U16"
+    "default": "Slovakia Selects U14"
    }
   },
   {
    "assists": 1,
-   "gameTypeId": 3,
-   "gamesPlayed": 8,
-   "goals": 1,
-   "leagueAbbrev": "TV-Pucken",
-   "pim": 0,
-   "plusMinus": 5,
-   "points": 2,
-   "season": 20122013,
-   "sequence": 134601,
+   "gameTypeId": 2,
+   "gamesPlayed": 6,
+   "goals": 3,
+   "leagueAbbrev": "WSI U13",
+   "pim": 27,
+   "points": 4,
+   "season": 20142015,
+   "sequence": 12,
    "teamName": {
-    "default": "Stockholm Nord"
+    "default": "Slovakia Selects U13"
+   }
+  },
+  {
+   "assists": 0,
+   "gameTypeId": 2,
+   "gamesPlayed": 2,
+   "goals": 1,
+   "leagueAbbrev": "QC Int PW",
+   "pim": 0,
+   "points": 1,
+   "season": 20142015,
+   "sequence": 13,
+   "teamName": {
+    "default": "Slovakia K&B Stars"
    }
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8474150,
+   "playerId": 8478406,
    "lastName": {
-    "default": "Backlund"
+    "default": "Blackwood"
    },
    "firstName": {
-    "default": "Mikael"
+    "default": "Mackenzie"
    },
-   "playerSlug": "mikael-backlund-8474150"
+   "playerSlug": "mackenzie-blackwood-8478406"
   },
   {
-   "playerId": 8480860,
+   "playerId": 8470613,
    "lastName": {
-    "default": "Bahl"
+    "default": "Burns"
    },
    "firstName": {
-    "default": "Kevin"
+    "default": "Brent"
    },
-   "playerSlug": "kevin-bahl-8480860"
+   "playerSlug": "brent-burns-8470613"
   },
   {
-   "playerId": 8484154,
+   "playerId": 8486171,
    "lastName": {
-    "default": "Castagna"
+    "default": "Hughes"
    },
    "firstName": {
-    "default": "Jonathan"
+    "default": "T.J."
    },
-   "playerSlug": "jonathan-castagna-8484154"
+   "playerSlug": "t-j-hughes-8486171"
   }
  ]
 }
