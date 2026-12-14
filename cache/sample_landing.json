@@ -1,170 +1,211 @@
 {
- "playerId": 8484497,
+ "playerId": 8484805,
  "isActive": true,
- "currentTeamId": 21,
- "currentTeamAbbrev": "COL",
+ "currentTeamId": 10,
+ "currentTeamAbbrev": "TOR",
  "fullTeamName": {
-  "default": "Colorado Avalanche",
-  "fr": "Avalanche du Colorado"
+  "default": "Toronto Maple Leafs",
+  "fr": "Maple Leafs de Toronto"
  },
  "teamCommonName": {
-  "default": "Avalanche"
+  "default": "Maple Leafs"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Colorado",
-  "fr": "du Colorado"
+  "default": "Toronto",
+  "fr": "de Toronto"
  },
  "firstName": {
-  "default": "Maros"
+  "default": "Ben"
  },
  "lastName": {
-  "default": "Jedlicka"
+  "default": "Danford"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
- "sweaterNumber": 55,
- "position": "C",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484497.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8484497.jpg",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+ "sweaterNumber": 38,
+ "position": "D",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484805.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8484805.jpg",
  "heightInInches": 74,
  "heightInCentimeters": 188,
- "weightInPounds": 194,
- "weightInKilograms": 88,
- "birthDate": "2002-10-23",
+ "weightInPounds": 200,
+ "weightInKilograms": 91,
+ "birthDate": "2006-02-06",
  "birthCity": {
-  "default": "Trnava"
+  "default": "Belleville"
  },
- "birthCountry": "SVK",
- "shootsCatches": "L",
+ "birthStateProvince": {
+  "default": "Ontario"
+ },
+ "birthCountry": "CAN",
+ "shootsCatches": "R",
  "draftDetails": {
-  "year": 2023,
-  "teamAbbrev": "COL",
-  "round": 7,
-  "pickInRound": 27,
-  "overallPick": 219
+  "year": 2024,
+  "teamAbbrev": "TOR",
+  "round": 1,
+  "pickInRound": 31,
+  "overallPick": 31
  },
- "playerSlug": "maros-jedlicka-8484497",
+ "playerSlug": "ben-danford-8484805",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 0,
+    "assists": 1,
     "gameWinningGoals": 0,
     "gamesPlayed": 1,
     "goals": 0,
     "otGoals": 0,
     "pim": 0,
-    "plusMinus": 0,
-    "points": 0,
+    "plusMinus": 1,
+    "points": 1,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
     "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 0
+    "shots": 1
+   },
+   "career": {
+    "assists": 1,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 1,
+    "goals": 0,
+    "otGoals": 0,
+    "pim": 0,
+    "plusMinus": 1,
+    "points": 1,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.0,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 1
    }
   }
  },
- "careerTotals": {},
+ "careerTotals": {
+  "regularSeason": {
+   "assists": 1,
+   "avgToi": "16:04",
+   "gameWinningGoals": 0,
+   "gamesPlayed": 1,
+   "goals": 0,
+   "otGoals": 0,
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 1,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "shootingPctg": 0.0,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 1
+  }
+ },
  "shopLink": "#TODO",
  "twitterLink": "#TODO",
  "watchLink": "#TODO",
  "last5Games": [
   {
-   "assists": 0,
-   "gameDate": "2026-12-12",
-   "gameId": 2026020524,
+   "assists": 1,
+   "gameDate": "2026-12-13",
+   "gameId": 2026020529,
    "gameTypeId": 2,
    "goals": 0,
    "homeRoadFlag": "H",
-   "opponentAbbrev": "WSH",
+   "opponentAbbrev": "ANA",
    "pim": 0,
-   "plusMinus": 0,
-   "points": 0,
+   "plusMinus": 1,
+   "points": 1,
    "powerPlayGoals": 0,
-   "shifts": 9,
+   "shifts": 22,
    "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "COL",
-   "toi": "5:29"
+   "shots": 1,
+   "teamAbbrev": "TOR",
+   "toi": "16:04"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 3,
+   "assists": 13,
    "gameTypeId": 2,
-   "gamesPlayed": 9,
-   "goals": 1,
-   "leagueAbbrev": "WSI U14",
-   "pim": 0,
-   "points": 4,
-   "season": 20142015,
+   "gamesPlayed": 31,
+   "goals": 5,
+   "leagueAbbrev": "ETAHL U14",
+   "pim": 12,
+   "points": 18,
+   "season": 20192020,
    "sequence": 11,
    "teamName": {
-    "default": "Slovakia Selects U14"
-   }
-  },
-  {
-   "assists": 1,
-   "gameTypeId": 2,
-   "gamesPlayed": 6,
-   "goals": 3,
-   "leagueAbbrev": "WSI U13",
-   "pim": 27,
-   "points": 4,
-   "season": 20142015,
-   "sequence": 12,
-   "teamName": {
-    "default": "Slovakia Selects U13"
+    "default": "Quinte Red Devils U14 AAA"
    }
   },
   {
    "assists": 0,
    "gameTypeId": 2,
    "gamesPlayed": 2,
-   "goals": 1,
-   "leagueAbbrev": "QC Int PW",
-   "pim": 0,
-   "points": 1,
-   "season": 20142015,
-   "sequence": 13,
+   "goals": 0,
+   "leagueAbbrev": "ETAHL U15",
+   "pim": 2,
+   "points": 0,
+   "season": 20192020,
+   "sequence": 11,
    "teamName": {
-    "default": "Slovakia K&B Stars"
+    "default": "Quinte Red Devils U15 AAA"
+   }
+  },
+  {
+   "assists": 9,
+   "gameTypeId": 3,
+   "gamesPlayed": 11,
+   "goals": 0,
+   "leagueAbbrev": "ETAHL U14",
+   "pim": 4,
+   "points": 9,
+   "season": 20192020,
+   "sequence": 11,
+   "teamName": {
+    "default": "Quinte Red Devils U14 AAA"
    }
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8478406,
+   "playerId": 8482515,
    "lastName": {
-    "default": "Blackwood"
+    "default": "Akhtyamov"
    },
    "firstName": {
-    "default": "Mackenzie"
+    "default": "Artur"
    },
-   "playerSlug": "mackenzie-blackwood-8478406"
+   "playerSlug": "artur-akhtyamov-8482515"
   },
   {
-   "playerId": 8470613,
+   "playerId": 8483565,
    "lastName": {
-    "default": "Burns"
+    "default": "Blankenburg"
    },
    "firstName": {
-    "default": "Brent"
+    "default": "Nick"
    },
-   "playerSlug": "brent-burns-8470613"
+   "playerSlug": "nick-blankenburg-8483565"
   },
   {
-   "playerId": 8486171,
+   "playerId": 8476927,
    "lastName": {
-    "default": "Hughes"
+    "default": "Blueger",
+    "cs": "Blugers",
+    "sk": "Blugers"
    },
    "firstName": {
-    "default": "T.J."
+    "default": "Teddy",
+    "cs": "Theodors",
+    "sk": "Theodors"
    },
-   "playerSlug": "t-j-hughes-8486171"
+   "playerSlug": "teddy-blueger-8476927"
   }
  ]
 }
