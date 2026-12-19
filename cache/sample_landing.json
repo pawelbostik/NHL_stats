@@ -1,53 +1,55 @@
 {
- "playerId": 8483512,
+ "playerId": 8482763,
  "isActive": true,
- "currentTeamId": 22,
- "currentTeamAbbrev": "EDM",
+ "currentTeamId": 21,
+ "currentTeamAbbrev": "COL",
  "fullTeamName": {
-  "default": "Edmonton Oilers",
-  "fr": "Oilers d'Edmonton"
+  "default": "Colorado Avalanche",
+  "fr": "Avalanche du Colorado"
  },
  "teamCommonName": {
-  "default": "Oilers"
+  "default": "Avalanche"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Edmonton",
-  "fr": "d'Edmonton"
+  "default": "Colorado",
+  "fr": "du Colorado"
  },
  "firstName": {
-  "default": "Matt"
+  "default": "Fabian"
  },
  "lastName": {
-  "default": "Savoie"
+  "default": "Lysell"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
  "sweaterNumber": 22,
- "position": "C",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8483512.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8483512.jpg",
- "heightInInches": 69,
- "heightInCentimeters": 175,
- "weightInPounds": 180,
- "weightInKilograms": 82,
- "birthDate": "2004-01-01",
+ "position": "R",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482763.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8482763.jpg",
+ "heightInInches": 71,
+ "heightInCentimeters": 180,
+ "weightInPounds": 186,
+ "weightInKilograms": 84,
+ "birthDate": "2003-01-19",
  "birthCity": {
-  "default": "St. Albert",
-  "fr": "St-Albert"
+  "default": "Gothenburg",
+  "cs": "Göteborg",
+  "de": "Göteborg",
+  "fi": "Göteborg",
+  "fr": "Göteborg",
+  "sk": "Göteborg",
+  "sv": "Göteborg"
  },
- "birthStateProvince": {
-  "default": "Alberta"
- },
- "birthCountry": "CAN",
+ "birthCountry": "SWE",
  "shootsCatches": "R",
  "draftDetails": {
-  "year": 2022,
-  "teamAbbrev": "BUF",
+  "year": 2021,
+  "teamAbbrev": "BOS",
   "round": 1,
-  "pickInRound": 9,
-  "overallPick": 9
+  "pickInRound": 21,
+  "overallPick": 21
  },
- "playerSlug": "matt-savoie-8483512",
+ "playerSlug": "fabian-lysell-8482763",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -59,8 +61,8 @@
     "gamesPlayed": 1,
     "goals": 0,
     "otGoals": 0,
-    "pim": 2,
-    "plusMinus": -1,
+    "pim": 0,
+    "plusMinus": 0,
     "points": 0,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
@@ -70,59 +72,40 @@
     "shots": 1
    },
    "career": {
-    "assists": 20,
-    "gameWinningGoals": 5,
-    "gamesPlayed": 88,
-    "goals": 18,
+    "assists": 2,
+    "gameWinningGoals": 1,
+    "gamesPlayed": 12,
+    "goals": 1,
     "otGoals": 0,
-    "pim": 26,
-    "plusMinus": 1,
-    "points": 38,
-    "powerPlayGoals": 5,
-    "powerPlayPoints": 7,
-    "shootingPctg": 0.1241,
-    "shorthandedGoals": 2,
-    "shorthandedPoints": 2,
-    "shots": 145
+    "pim": 6,
+    "plusMinus": -4,
+    "points": 3,
+    "powerPlayGoals": 1,
+    "powerPlayPoints": 1,
+    "shootingPctg": 0.047599999999999996,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 21
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 20,
-   "avgToi": "14:29",
-   "faceoffWinningPctg": 0.41369999999999996,
-   "gameWinningGoals": 5,
-   "gamesPlayed": 88,
-   "goals": 18,
+   "assists": 2,
+   "avgToi": "13:27",
+   "gameWinningGoals": 1,
+   "gamesPlayed": 12,
+   "goals": 1,
    "otGoals": 0,
-   "pim": 26,
-   "plusMinus": 1,
-   "points": 38,
-   "powerPlayGoals": 5,
-   "powerPlayPoints": 7,
-   "shootingPctg": 0.1241,
-   "shorthandedGoals": 2,
-   "shorthandedPoints": 2,
-   "shots": 145
-  },
-  "playoffs": {
-   "assists": 1,
-   "avgToi": "14:17",
-   "faceoffWinningPctg": 0.0,
-   "gameWinningGoals": 0,
-   "gamesPlayed": 6,
-   "goals": 0,
-   "otGoals": 0,
-   "pim": 2,
-   "plusMinus": -1,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "powerPlayPoints": 0,
-   "shootingPctg": 0.0,
+   "pim": 6,
+   "plusMinus": -4,
+   "points": 3,
+   "powerPlayGoals": 1,
+   "powerPlayPoints": 1,
+   "shootingPctg": 0.047599999999999996,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 10
+   "shots": 21
   }
  },
  "shopLink": "#TODO",
@@ -131,97 +114,97 @@
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-12-17",
-   "gameId": 2026020557,
+   "gameDate": "2026-12-18",
+   "gameId": 2026020565,
    "gameTypeId": 2,
    "goals": 0,
    "homeRoadFlag": "H",
-   "opponentAbbrev": "DAL",
-   "pim": 2,
-   "plusMinus": -1,
+   "opponentAbbrev": "CAR",
+   "pim": 0,
+   "plusMinus": 0,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 12,
+   "shifts": 10,
    "shorthandedGoals": 0,
    "shots": 1,
-   "teamAbbrev": "EDM",
-   "toi": "8:58"
+   "teamAbbrev": "COL",
+   "toi": "6:51"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 2,
+   "assists": 30,
    "gameTypeId": 2,
-   "gamesPlayed": 6,
-   "goals": 3,
-   "leagueAbbrev": "Brick Invitational",
-   "pim": 2,
-   "points": 5,
-   "season": 20132014,
+   "gamesPlayed": 21,
+   "goals": 23,
+   "leagueAbbrev": "U16 Div.1",
+   "pim": 12,
+   "points": 53,
+   "season": 20162017,
    "sequence": 11,
    "teamName": {
-    "default": "Team Brick Alberta"
+    "default": "Hovås HC U16"
    }
   },
   {
-   "assists": 2,
-   "gameTypeId": 3,
-   "gamesPlayed": 2,
-   "goals": 1,
-   "leagueAbbrev": "Brick Invitational",
-   "pim": 4,
-   "points": 3,
-   "season": 20132014,
-   "sequence": 11,
+   "assists": 8,
+   "gameTypeId": 2,
+   "gamesPlayed": 4,
+   "goals": 8,
+   "leagueAbbrev": "U16 Div.2",
+   "pim": 6,
+   "points": 16,
+   "season": 20162017,
+   "sequence": 12,
    "teamName": {
-    "default": "Team Brick Alberta"
+    "default": "Hovås HC U16 2"
    }
   },
   {
-   "assists": 12,
+   "assists": 21,
    "gameTypeId": 2,
-   "gamesPlayed": 9,
-   "goals": 16,
-   "leagueAbbrev": "WSI U12",
-   "pim": 10,
-   "points": 28,
-   "season": 20152016,
+   "gamesPlayed": 21,
+   "goals": 23,
+   "leagueAbbrev": "U16 Elit",
+   "pim": 14,
+   "points": 44,
+   "season": 20172018,
    "sequence": 11,
    "teamName": {
-    "default": "Draftday Hockey Selects U12"
+    "default": "Frölunda HC U16"
    }
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8475883,
+   "playerId": 8478406,
    "lastName": {
-    "default": "Andersen"
+    "default": "Blackwood"
    },
    "firstName": {
-    "default": "Frederik"
+    "default": "Mackenzie"
    },
-   "playerSlug": "frederik-andersen-8475883"
+   "playerSlug": "mackenzie-blackwood-8478406"
   },
   {
-   "playerId": 8480803,
+   "playerId": 8470613,
    "lastName": {
-    "default": "Bouchard"
+    "default": "Burns"
    },
    "firstName": {
-    "default": "Evan"
+    "default": "Brent"
    },
-   "playerSlug": "evan-bouchard-8480803"
+   "playerSlug": "brent-burns-8470613"
   },
   {
-   "playerId": 8479638,
+   "playerId": 8486171,
    "lastName": {
-    "default": "Brazeau"
+    "default": "Hughes"
    },
    "firstName": {
-    "default": "Justin"
+    "default": "T.J."
    },
-   "playerSlug": "justin-brazeau-8479638"
+   "playerSlug": "t-j-hughes-8486171"
   }
  ]
 }
