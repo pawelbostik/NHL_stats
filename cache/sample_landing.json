@@ -1,55 +1,50 @@
 {
- "playerId": 8482763,
+ "playerId": 8480035,
  "isActive": true,
- "currentTeamId": 21,
- "currentTeamAbbrev": "COL",
+ "currentTeamId": 6,
+ "currentTeamAbbrev": "BOS",
  "fullTeamName": {
-  "default": "Colorado Avalanche",
-  "fr": "Avalanche du Colorado"
+  "default": "Boston Bruins",
+  "fr": "Bruins de Boston"
  },
  "teamCommonName": {
-  "default": "Avalanche"
+  "default": "Bruins"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Colorado",
-  "fr": "du Colorado"
+  "default": "Boston",
+  "fr": "de Boston"
  },
  "firstName": {
-  "default": "Fabian"
+  "default": "Henri"
  },
  "lastName": {
-  "default": "Lysell"
+  "default": "Jokiharju"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
- "sweaterNumber": 22,
- "position": "R",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482763.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8482763.jpg",
- "heightInInches": 71,
- "heightInCentimeters": 180,
- "weightInPounds": 186,
- "weightInKilograms": 84,
- "birthDate": "2003-01-19",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+ "sweaterNumber": 20,
+ "position": "D",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480035.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8480035.jpg",
+ "heightInInches": 72,
+ "heightInCentimeters": 183,
+ "weightInPounds": 194,
+ "weightInKilograms": 88,
+ "birthDate": "1999-06-17",
  "birthCity": {
-  "default": "Gothenburg",
-  "cs": "Göteborg",
-  "de": "Göteborg",
-  "fi": "Göteborg",
-  "fr": "Göteborg",
-  "sk": "Göteborg",
-  "sv": "Göteborg"
+  "default": "Oulu",
+  "sv": "Uleåborg"
  },
- "birthCountry": "SWE",
+ "birthCountry": "FIN",
  "shootsCatches": "R",
  "draftDetails": {
-  "year": 2021,
-  "teamAbbrev": "BOS",
+  "year": 2017,
+  "teamAbbrev": "CHI",
   "round": 1,
-  "pickInRound": 21,
-  "overallPick": 21
+  "pickInRound": 29,
+  "overallPick": 29
  },
- "playerSlug": "fabian-lysell-8482763",
+ "playerSlug": "henri-jokiharju-8480035",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
@@ -62,50 +57,67 @@
     "goals": 0,
     "otGoals": 0,
     "pim": 0,
-    "plusMinus": 0,
+    "plusMinus": -1,
     "points": 0,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
     "shootingPctg": 0.0,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 1
+    "shots": 0
    },
    "career": {
-    "assists": 2,
-    "gameWinningGoals": 1,
-    "gamesPlayed": 12,
-    "goals": 1,
-    "otGoals": 0,
-    "pim": 6,
-    "plusMinus": -4,
-    "points": 3,
+    "assists": 91,
+    "gameWinningGoals": 4,
+    "gamesPlayed": 449,
+    "goals": 21,
+    "otGoals": 1,
+    "pim": 154,
+    "plusMinus": -16,
+    "points": 112,
     "powerPlayGoals": 1,
-    "powerPlayPoints": 1,
-    "shootingPctg": 0.047599999999999996,
+    "powerPlayPoints": 9,
+    "shootingPctg": 0.0392,
     "shorthandedGoals": 0,
-    "shorthandedPoints": 0,
-    "shots": 21
+    "shorthandedPoints": 1,
+    "shots": 535
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 2,
-   "avgToi": "13:27",
-   "gameWinningGoals": 1,
-   "gamesPlayed": 12,
-   "goals": 1,
-   "otGoals": 0,
-   "pim": 6,
-   "plusMinus": -4,
-   "points": 3,
+   "assists": 91,
+   "avgToi": "19:03",
+   "gameWinningGoals": 4,
+   "gamesPlayed": 449,
+   "goals": 21,
+   "otGoals": 1,
+   "pim": 154,
+   "plusMinus": -16,
+   "points": 112,
    "powerPlayGoals": 1,
-   "powerPlayPoints": 1,
-   "shootingPctg": 0.047599999999999996,
+   "powerPlayPoints": 9,
+   "shootingPctg": 0.0392,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 1,
+   "shots": 535
+  },
+  "playoffs": {
+   "assists": 0,
+   "avgToi": "15:50",
+   "gameWinningGoals": 0,
+   "gamesPlayed": 2,
+   "goals": 0,
+   "otGoals": 0,
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "shootingPctg": 0.0,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 21
+   "shots": 4
   }
  },
  "shopLink": "#TODO",
@@ -114,97 +126,104 @@
  "last5Games": [
   {
    "assists": 0,
-   "gameDate": "2026-12-18",
-   "gameId": 2026020565,
+   "gameDate": "2026-12-19",
+   "gameId": 2026020567,
    "gameTypeId": 2,
    "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "CAR",
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "NJD",
    "pim": 0,
-   "plusMinus": 0,
+   "plusMinus": -1,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 10,
+   "shifts": 24,
    "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "COL",
-   "toi": "6:51"
+   "shots": 0,
+   "teamAbbrev": "BOS",
+   "toi": "18:57"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 30,
+   "assists": 0,
    "gameTypeId": 2,
-   "gamesPlayed": 21,
-   "goals": 23,
-   "leagueAbbrev": "U16 Div.1",
-   "pim": 12,
-   "points": 53,
-   "season": 20162017,
+   "gamesPlayed": 3,
+   "goals": 0,
+   "leagueAbbrev": "QC Int PW",
+   "pim": 2,
+   "points": 0,
+   "season": 20112012,
    "sequence": 11,
    "teamName": {
-    "default": "Hovås HC U16"
+    "default": "Finland Selects U13"
    }
   },
   {
-   "assists": 8,
-   "gameTypeId": 2,
-   "gamesPlayed": 4,
-   "goals": 8,
-   "leagueAbbrev": "U16 Div.2",
-   "pim": 6,
-   "points": 16,
-   "season": 20162017,
-   "sequence": 12,
+   "assists": 0,
+   "gameTypeId": 3,
+   "gamesPlayed": 3,
+   "goals": 0,
+   "leagueAbbrev": "QC Int PW",
+   "pim": 2,
+   "points": 0,
+   "season": 20112012,
+   "sequence": 10280205,
    "teamName": {
-    "default": "Hovås HC U16 2"
+    "default": "Finland Selects U13"
    }
   },
   {
-   "assists": 21,
+   "assists": 17,
    "gameTypeId": 2,
-   "gamesPlayed": 21,
-   "goals": 23,
-   "leagueAbbrev": "U16 Elit",
+   "gamesPlayed": 32,
+   "goals": 6,
+   "leagueAbbrev": "Jr. C SM-sarja",
    "pim": 14,
-   "points": 44,
-   "season": 20172018,
-   "sequence": 11,
+   "plusMinus": 0,
+   "points": 23,
+   "season": 20132014,
+   "sequence": 80132,
    "teamName": {
-    "default": "Frölunda HC U16"
+    "default": "Jokerit U16"
    }
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8478406,
+   "playerId": 8481219,
    "lastName": {
-    "default": "Blackwood"
+    "default": "Aspirot"
    },
    "firstName": {
-    "default": "Mackenzie"
+    "default": "Jonathan"
    },
-   "playerSlug": "mackenzie-blackwood-8478406"
+   "playerSlug": "jonathan-aspirot-8481219"
   },
   {
-   "playerId": 8470613,
+   "playerId": 8478840,
    "lastName": {
-    "default": "Burns"
+    "default": "Borgen"
    },
    "firstName": {
-    "default": "Brent"
+    "default": "Will",
+    "cs": "William",
+    "de": "William",
+    "es": "William",
+    "fi": "William",
+    "sk": "William",
+    "sv": "William"
    },
-   "playerSlug": "brent-burns-8470613"
+   "playerSlug": "william-borgen-8478840"
   },
   {
-   "playerId": 8486171,
+   "playerId": 8483017,
    "lastName": {
-    "default": "Hughes"
+    "default": "Brunet"
    },
    "firstName": {
-    "default": "T.J."
+    "default": "Frederic"
    },
-   "playerSlug": "t-j-hughes-8486171"
+   "playerSlug": "frederic-brunet-8483017"
   }
  ]
 }
