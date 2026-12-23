@@ -1,94 +1,102 @@
 {
- "playerId": 8481544,
+ "playerId": 8484255,
  "isActive": true,
- "currentTeamId": 14,
- "currentTeamAbbrev": "TBL",
+ "currentTeamId": 7,
+ "currentTeamAbbrev": "BUF",
  "fullTeamName": {
-  "default": "Tampa Bay Lightning",
-  "fr": "Lightning de Tampa Bay"
+  "default": "Buffalo Sabres",
+  "fr": "Sabres de Buffalo"
  },
  "teamCommonName": {
-  "default": "Lightning"
+  "default": "Sabres"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Tampa Bay",
-  "fr": "de Tampa Bay"
+  "default": "Buffalo",
+  "fr": "de Buffalo"
  },
  "firstName": {
-  "default": "Mads"
+  "default": "Jason"
  },
  "lastName": {
-  "default": "Sogaard",
-  "fi": "Søgaard",
-  "sv": "Søgaard"
+  "default": "Polin"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
- "sweaterNumber": 30,
- "position": "G",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481544.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8481544.jpg",
- "heightInInches": 79,
- "heightInCentimeters": 201,
- "weightInPounds": 235,
- "weightInKilograms": 107,
- "birthDate": "2000-12-13",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+ "sweaterNumber": 41,
+ "position": "R",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484255.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8484255.jpg",
+ "heightInInches": 72,
+ "heightInCentimeters": 183,
+ "weightInPounds": 198,
+ "weightInKilograms": 90,
+ "birthDate": "1999-06-17",
  "birthCity": {
-  "default": "Aalborg",
-  "fi": "Ålborg",
-  "sv": "Ålborg"
+  "default": "Holt"
  },
- "birthCountry": "DNK",
- "shootsCatches": "L",
- "draftDetails": {
-  "year": 2019,
-  "teamAbbrev": "OTT",
-  "round": 2,
-  "pickInRound": 6,
-  "overallPick": 37
+ "birthStateProvince": {
+  "default": "Michigan"
  },
- "playerSlug": "mads-sogaard-8481544",
+ "birthCountry": "USA",
+ "shootsCatches": "R",
+ "playerSlug": "jason-polin-8484255",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
+    "assists": 0,
+    "gameWinningGoals": 0,
     "gamesPlayed": 1,
-    "goalsAgainstAvg": 3.103448,
-    "losses": 1,
-    "otLosses": 0,
-    "savePctg": 0.888889,
-    "shutouts": 0,
-    "wins": 0
+    "goals": 1,
+    "otGoals": 0,
+    "pim": 2,
+    "plusMinus": 1,
+    "points": 1,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.333333,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 3
    },
    "career": {
-    "gamesPlayed": 32,
-    "goalsAgainstAvg": 3.585654,
-    "losses": 12,
-    "otLosses": 3,
-    "savePctg": 0.877451,
-    "shutouts": 0,
-    "wins": 12
+    "assists": 0,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 14,
+    "goals": 2,
+    "otGoals": 0,
+    "pim": 4,
+    "plusMinus": 3,
+    "points": 2,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.1666,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 12
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 1,
-   "gamesPlayed": 32,
-   "gamesStarted": 27,
-   "goals": 0,
-   "goalsAgainst": 100,
-   "goalsAgainstAvg": 3.585654,
-   "losses": 12,
-   "otLosses": 3,
-   "pim": 2,
-   "savePctg": 0.877451,
-   "shotsAgainst": 816,
-   "shutouts": 0,
-   "timeOnIce": "1673:20",
-   "wins": 12
+   "assists": 0,
+   "avgToi": "7:12",
+   "faceoffWinningPctg": 0.6666,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 14,
+   "goals": 2,
+   "otGoals": 0,
+   "pim": 4,
+   "plusMinus": 3,
+   "points": 2,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "shootingPctg": 0.1666,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 12
   }
  },
  "shopLink": "#TODO",
@@ -96,112 +104,98 @@
  "watchLink": "#TODO",
  "last5Games": [
   {
-   "decision": "L",
-   "gameDate": "2026-12-20",
-   "gameId": 2026020578,
+   "assists": 0,
+   "gameDate": "2026-12-22",
+   "gameId": 2026020593,
    "gameTypeId": 2,
-   "gamesStarted": 1,
-   "goalsAgainst": 3,
+   "goals": 1,
    "homeRoadFlag": "R",
-   "opponentAbbrev": "DET",
-   "penaltyMins": 0,
-   "savePctg": 0.888889,
-   "shotsAgainst": 27,
-   "teamAbbrev": "TBL",
-   "toi": "58:00"
+   "opponentAbbrev": "PIT",
+   "pim": 2,
+   "plusMinus": 1,
+   "points": 1,
+   "powerPlayGoals": 0,
+   "shifts": 12,
+   "shorthandedGoals": 0,
+   "shots": 3,
+   "teamAbbrev": "BUF",
+   "toi": "8:14"
   }
  ],
  "seasonTotals": [
   {
+   "assists": 0,
    "gameTypeId": 2,
-   "gamesPlayed": 2,
-   "goalsAgainst": 6,
-   "goalsAgainstAvg": 3.0,
-   "leagueAbbrev": "WJC-18 D1A",
-   "losses": 1,
-   "otLosses": 0,
-   "savePctg": 0.895,
-   "season": 20162017,
-   "sequence": 17315,
-   "shotsAgainst": 57,
-   "shutouts": 0,
+   "gamesPlayed": 4,
+   "goals": 0,
+   "leagueAbbrev": "QC Int PW",
+   "pim": 0,
+   "points": 0,
+   "season": 20112012,
+   "sequence": 11,
    "teamName": {
-    "default": "Denmark U18"
-   },
-   "timeOnIce": "120:00",
-   "wins": 1
+    "default": "Detroit Little Caesars"
+   }
   },
   {
+   "assists": 5,
    "gameTypeId": 2,
-   "gamesPlayed": 3,
-   "goalsAgainst": 12,
-   "goalsAgainstAvg": 4.52,
-   "leagueAbbrev": "WJC-18 D1A",
-   "losses": 2,
-   "otLosses": 0,
-   "savePctg": 0.793,
-   "season": 20172018,
-   "sequence": 17315,
-   "shotsAgainst": 58,
-   "shutouts": 0,
+   "gamesPlayed": 19,
+   "goals": 8,
+   "leagueAbbrev": "HPHL 13U",
+   "pim": 20,
+   "points": 13,
+   "season": 20122013,
+   "sequence": 11,
    "teamName": {
-    "default": "Denmark U18"
-   },
-   "timeOnIce": "159:00",
-   "wins": 1
+    "default": "Honeybaked 13U AAA"
+   }
   },
   {
+   "assists": 8,
    "gameTypeId": 2,
-   "gamesPlayed": 22,
-   "goalsAgainst": 50,
-   "goalsAgainstAvg": 2.64,
-   "leagueAbbrev": "NAHL",
-   "losses": 6,
-   "otLosses": 2,
-   "savePctg": 0.909,
-   "season": 20172018,
-   "sequence": 72494,
-   "shotsAgainst": 598,
-   "shutouts": 0,
+   "gamesPlayed": 16,
+   "goals": 5,
+   "leagueAbbrev": "HPHL 14U",
+   "pim": 0,
+   "points": 13,
+   "season": 20132014,
+   "sequence": 11,
    "teamName": {
-    "default": "Austin Bruins"
-   },
-   "timeOnIce": "1137:00",
-   "wins": 11
+    "default": "Honeybaked 14U AAA"
+   }
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8474590,
+   "playerId": 8484145,
    "lastName": {
-    "default": "Carlson"
+    "default": "Benson"
    },
    "firstName": {
-    "default": "John"
+    "default": "Zach"
    },
-   "playerSlug": "john-carlson-8474590"
+   "playerSlug": "zach-benson-8484145"
   },
   {
-   "playerId": 8478416,
+   "playerId": 8475842,
    "lastName": {
-    "default": "Cernak",
-    "cs": "Černák",
-    "sk": "Černák"
+    "default": "Carrick"
    },
    "firstName": {
-    "default": "Erik"
+    "default": "Sam"
    },
-   "playerSlug": "erik-cernak-8478416"
+   "playerSlug": "sam-carrick-8475842"
   },
   {
-   "playerId": 8478519,
+   "playerId": 8481806,
    "lastName": {
-    "default": "Cirelli"
+    "default": "Crevier"
    },
    "firstName": {
-    "default": "Anthony"
+    "default": "Louis"
    },
-   "playerSlug": "anthony-cirelli-8478519"
+   "playerSlug": "louis-crevier-8481806"
   }
  ]
 }
