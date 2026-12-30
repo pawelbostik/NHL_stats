@@ -1,36 +1,36 @@
 {
- "playerId": 8480441,
+ "playerId": 8477480,
  "isActive": true,
- "currentTeamId": 23,
- "currentTeamAbbrev": "VAN",
+ "currentTeamId": 28,
+ "currentTeamAbbrev": "SJS",
  "fullTeamName": {
-  "default": "Vancouver Canucks",
-  "fr": "Canucks de Vancouver"
+  "default": "San Jose Sharks",
+  "fr": "Sharks de San Jose"
  },
  "teamCommonName": {
-  "default": "Canucks"
+  "default": "Sharks"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Vancouver",
-  "fr": "de Vancouver"
+  "default": "San Jose",
+  "fr": "de San Jose"
  },
  "firstName": {
-  "default": "Trey"
+  "default": "Eric"
  },
  "lastName": {
-  "default": "Fix-Wolansky"
+  "default": "Comrie"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
- "sweaterNumber": 64,
- "position": "R",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480441.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8480441.jpg",
- "heightInInches": 66,
- "heightInCentimeters": 168,
- "weightInPounds": 193,
- "weightInKilograms": 88,
- "birthDate": "1999-05-26",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+ "sweaterNumber": 1,
+ "position": "G",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477480.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8477480.jpg",
+ "heightInInches": 73,
+ "heightInCentimeters": 185,
+ "weightInPounds": 190,
+ "weightInKilograms": 86,
+ "birthDate": "1995-07-06",
  "birthCity": {
   "default": "Edmonton"
  },
@@ -38,72 +38,72 @@
   "default": "Alberta"
  },
  "birthCountry": "CAN",
- "shootsCatches": "R",
+ "shootsCatches": "L",
  "draftDetails": {
-  "year": 2018,
-  "teamAbbrev": "CBJ",
-  "round": 7,
-  "pickInRound": 18,
-  "overallPick": 204
+  "year": 2013,
+  "teamAbbrev": "WPG",
+  "round": 2,
+  "pickInRound": 29,
+  "overallPick": 59
  },
- "playerSlug": "trey-fix-wolansky-8480441",
+ "playerSlug": "eric-comrie-8477480",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 0,
-    "gameWinningGoals": 0,
     "gamesPlayed": 1,
-    "goals": 0,
-    "otGoals": 0,
-    "pim": 0,
-    "plusMinus": -1,
-    "points": 0,
-    "powerPlayGoals": 0,
-    "powerPlayPoints": 0,
-    "shootingPctg": 0.0,
-    "shorthandedGoals": 0,
-    "shorthandedPoints": 0,
-    "shots": 1
+    "goalsAgainstAvg": 5.0,
+    "losses": 1,
+    "otLosses": 0,
+    "savePctg": 0.8,
+    "shutouts": 0,
+    "wins": 0
    },
    "career": {
-    "assists": 2,
-    "gameWinningGoals": 0,
-    "gamesPlayed": 26,
-    "goals": 4,
-    "otGoals": 0,
-    "pim": 2,
-    "plusMinus": -6,
-    "points": 6,
-    "powerPlayGoals": 0,
-    "powerPlayPoints": 0,
-    "shootingPctg": 0.0975,
-    "shorthandedGoals": 0,
-    "shorthandedPoints": 0,
-    "shots": 41
+    "gamesPlayed": 103,
+    "goalsAgainstAvg": 3.133519,
+    "losses": 48,
+    "otLosses": 4,
+    "savePctg": 0.895631,
+    "shutouts": 4,
+    "wins": 45
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 2,
-   "avgToi": "10:35",
-   "faceoffWinningPctg": 0.0,
-   "gameWinningGoals": 0,
-   "gamesPlayed": 26,
-   "goals": 4,
-   "otGoals": 0,
+   "gamesPlayed": 103,
+   "gamesStarted": 98,
+   "goals": 0,
+   "goalsAgainst": 301,
+   "goalsAgainstAvg": 3.133519,
+   "losses": 48,
+   "otLosses": 4,
    "pim": 2,
-   "plusMinus": -6,
-   "points": 6,
-   "powerPlayGoals": 0,
-   "powerPlayPoints": 0,
-   "shootingPctg": 0.0975,
-   "shorthandedGoals": 0,
-   "shorthandedPoints": 0,
-   "shots": 41
+   "savePctg": 0.895631,
+   "shotsAgainst": 2884,
+   "shutouts": 4,
+   "timeOnIce": "5763:29",
+   "wins": 45
+  },
+  "playoffs": {
+   "assists": 0,
+   "gamesPlayed": 3,
+   "gamesStarted": 0,
+   "goals": 0,
+   "goalsAgainst": 1,
+   "goalsAgainstAvg": 1.395889,
+   "losses": 0,
+   "otLosses": 0,
+   "pim": 0,
+   "savePctg": 0.923077,
+   "shotsAgainst": 13,
+   "shutouts": 0,
+   "timeOnIce": "42:59",
+   "wins": 0
   }
  },
  "shopLink": "#TODO",
@@ -111,101 +111,105 @@
  "watchLink": "#TODO",
  "last5Games": [
   {
-   "assists": 0,
-   "gameDate": "2026-12-28",
-   "gameId": 2026020625,
+   "decision": "L",
+   "gameDate": "2026-12-29",
+   "gameId": 2026020632,
    "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "LAK",
-   "pim": 0,
-   "plusMinus": -1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 15,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "VAN",
-   "toi": "10:46"
+   "gamesStarted": 1,
+   "goalsAgainst": 5,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "CGY",
+   "penaltyMins": 0,
+   "savePctg": 0.8,
+   "shotsAgainst": 25,
+   "teamAbbrev": "SJS",
+   "toi": "60:00"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 10,
    "gameTypeId": 2,
-   "gamesPlayed": 33,
-   "goals": 14,
-   "leagueAbbrev": "AMBHL",
-   "pim": 28,
-   "plusMinus": 0,
-   "points": 24,
-   "season": 20122013,
-   "sequence": 56338,
+   "gamesPlayed": 19,
+   "goalsAgainst": 24,
+   "goalsAgainstAvg": 1.34,
+   "leagueAbbrev": "T1EHL",
+   "losses": 2,
+   "season": 20102011,
+   "sequence": 1,
+   "shutouts": 5,
    "teamName": {
-    "default": "CAC Canadians Bantam AAA"
-   }
+    "default": "L.A. Selects"
+   },
+   "ties": 0,
+   "timeOnIce": "966:00",
+   "wins": 16
   },
   {
-   "assists": 41,
+   "gameTypeId": 3,
+   "gamesPlayed": 1,
+   "goalsAgainst": 1,
+   "goalsAgainstAvg": 3.0,
+   "leagueAbbrev": "WHL",
+   "losses": 0,
+   "season": 20102011,
+   "sequence": 2,
+   "shutouts": 0,
+   "teamName": {
+    "default": "Tri-City"
+   },
+   "timeOnIce": "20:00",
+   "wins": 0
+  },
+  {
    "gameTypeId": 2,
    "gamesPlayed": 31,
-   "goals": 19,
-   "leagueAbbrev": "AMBHL",
-   "pim": 69,
-   "plusMinus": 0,
-   "points": 60,
-   "season": 20132014,
-   "sequence": 56338,
+   "goalsAgainst": 74,
+   "goalsAgainstAvg": 2.67,
+   "leagueAbbrev": "WHL",
+   "losses": 6,
+   "savePctg": 0.9,
+   "season": 20112012,
+   "sequence": 1,
+   "shotsAgainst": 740,
+   "shutouts": 3,
    "teamName": {
-    "default": "CAC Canadians Bantam AAA"
-   }
-  },
-  {
-   "assists": 4,
-   "gameTypeId": 3,
-   "gamesPlayed": 5,
-   "goals": 3,
-   "leagueAbbrev": "AMBHL",
-   "pim": 8,
-   "plusMinus": 0,
-   "points": 7,
-   "season": 20132014,
-   "sequence": 56338,
-   "teamName": {
-    "default": "CAC Canadians Bantam AAA"
-   }
+    "default": "Tri-City"
+   },
+   "ties": 2,
+   "timeOnIce": "1663:00",
+   "wins": 19
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8483395,
+   "playerId": 8482700,
    "lastName": {
-    "default": "Bains"
+    "default": "Allan"
    },
    "firstName": {
-    "default": "Arshdeep"
+    "default": "Nolan"
    },
-   "playerSlug": "arshdeep-bains-8483395"
+   "playerSlug": "nolan-allan-8482700"
   },
   {
-   "playerId": 8478444,
+   "playerId": 8482137,
    "lastName": {
-    "default": "Boeser"
+    "default": "Askarov"
    },
    "firstName": {
-    "default": "Brock"
+    "default": "Yaroslav"
    },
-   "playerSlug": "brock-boeser-8478444"
+   "playerSlug": "yaroslav-askarov-8482137"
   },
   {
-   "playerId": 8478465,
+   "playerId": 8484152,
    "lastName": {
-    "default": "Brisebois"
+    "default": "Cagnoni"
    },
    "firstName": {
-    "default": "Guillaume"
+    "default": "Luca"
    },
-   "playerSlug": "guillaume-brisebois-8478465"
+   "playerSlug": "luca-cagnoni-8484152"
   }
  ]
 }
