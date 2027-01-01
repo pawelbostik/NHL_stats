@@ -1,127 +1,109 @@
 {
- "playerId": 8470613,
+ "playerId": 8479550,
  "isActive": true,
- "currentTeamId": 21,
- "currentTeamAbbrev": "COL",
+ "currentTeamId": 54,
+ "currentTeamAbbrev": "VGK",
  "fullTeamName": {
-  "default": "Colorado Avalanche",
-  "fr": "Avalanche du Colorado"
+  "default": "Vegas Golden Knights",
+  "fr": "Golden Knights de Vegas"
  },
  "teamCommonName": {
-  "default": "Avalanche"
+  "default": "Golden Knights"
  },
  "teamPlaceNameWithPreposition": {
-  "default": "Colorado",
-  "fr": "du Colorado"
+  "default": "Vegas",
+  "fr": "de Vegas"
  },
  "firstName": {
-  "default": "Brent"
+  "default": "Tanner"
  },
  "lastName": {
-  "default": "Burns"
+  "default": "Laczynski"
  },
  "badges": [],
- "teamLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
- "sweaterNumber": 84,
- "position": "D",
- "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8470613.png",
- "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8470613.jpg",
- "heightInInches": 77,
- "heightInCentimeters": 196,
- "weightInPounds": 228,
- "weightInKilograms": 103,
- "birthDate": "1985-03-09",
+ "teamLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+ "sweaterNumber": 28,
+ "position": "C",
+ "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8479550.png",
+ "heroImage": "https://assets.nhle.com/mugs/actionshots/1296x729/8479550.jpg",
+ "heightInInches": 73,
+ "heightInCentimeters": 185,
+ "weightInPounds": 200,
+ "weightInKilograms": 91,
+ "birthDate": "1997-06-01",
  "birthCity": {
-  "default": "Barrie"
+  "default": "Minooka"
  },
  "birthStateProvince": {
-  "default": "Ontario"
+  "default": "Illinois"
  },
- "birthCountry": "CAN",
+ "birthCountry": "USA",
  "shootsCatches": "R",
  "draftDetails": {
-  "year": 2003,
-  "teamAbbrev": "MIN",
-  "round": 1,
-  "pickInRound": 20,
-  "overallPick": 20
+  "year": 2016,
+  "teamAbbrev": "PHI",
+  "round": 6,
+  "pickInRound": 18,
+  "overallPick": 169
  },
- "playerSlug": "brent-burns-8470613",
+ "playerSlug": "tanner-laczynski-8479550",
  "inTop100AllTime": 0,
  "inHHOF": 0,
  "featuredStats": {
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "assists": 11,
+    "assists": 0,
     "gameWinningGoals": 0,
-    "gamesPlayed": 38,
-    "goals": 1,
+    "gamesPlayed": 1,
+    "goals": 0,
     "otGoals": 0,
-    "pim": 16,
-    "plusMinus": 1,
-    "points": 12,
+    "pim": 0,
+    "plusMinus": 0,
+    "points": 0,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.018182,
+    "shootingPctg": 0.0,
     "shorthandedGoals": 0,
-    "shorthandedPoints": 1,
-    "shots": 55
+    "shorthandedPoints": 0,
+    "shots": 1
    },
    "career": {
-    "assists": 683,
-    "gameWinningGoals": 47,
-    "gamesPlayed": 1617,
-    "goals": 274,
-    "otGoals": 16,
-    "pim": 903,
-    "plusMinus": 44,
-    "points": 957,
-    "powerPlayGoals": 88,
-    "powerPlayPoints": 323,
-    "shootingPctg": 0.064,
-    "shorthandedGoals": 3,
-    "shorthandedPoints": 18,
-    "shots": 4278
+    "assists": 7,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 57,
+    "goals": 3,
+    "otGoals": 0,
+    "pim": 12,
+    "plusMinus": -6,
+    "points": 10,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 1,
+    "shootingPctg": 0.0681,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 44
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 683,
-   "avgToi": "22:02",
-   "faceoffWinningPctg": 0.455,
-   "gameWinningGoals": 47,
-   "gamesPlayed": 1617,
-   "goals": 274,
-   "otGoals": 16,
-   "pim": 903,
-   "plusMinus": 44,
-   "points": 957,
-   "powerPlayGoals": 88,
-   "powerPlayPoints": 323,
-   "shootingPctg": 0.064,
-   "shorthandedGoals": 3,
-   "shorthandedPoints": 18,
-   "shots": 4278
-  },
-  "playoffs": {
-   "assists": 60,
-   "avgToi": "23:41",
-   "faceoffWinningPctg": 0.22219999999999998,
+   "assists": 7,
+   "avgToi": "9:40",
+   "faceoffWinningPctg": 0.478,
    "gameWinningGoals": 0,
-   "gamesPlayed": 148,
-   "goals": 24,
+   "gamesPlayed": 57,
+   "goals": 3,
    "otGoals": 0,
-   "pim": 123,
-   "plusMinus": 25,
-   "points": 84,
-   "powerPlayGoals": 8,
-   "powerPlayPoints": 32,
-   "shootingPctg": 0.0559,
+   "pim": 12,
+   "plusMinus": -6,
+   "points": 10,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 1,
+   "shootingPctg": 0.0681,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 429
+   "shots": 44
   }
  },
  "shopLink": "#TODO",
@@ -129,181 +111,103 @@
  "watchLink": "#TODO",
  "last5Games": [
   {
-   "assists": 1,
-   "gameDate": "2026-12-29",
-   "gameId": 2026020633,
+   "assists": 0,
+   "gameDate": "2026-12-31",
+   "gameId": 2026020646,
    "gameTypeId": 2,
    "goals": 0,
    "homeRoadFlag": "H",
    "opponentAbbrev": "STL",
-   "pim": 2,
-   "plusMinus": 0,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "shifts": 22,
-   "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "COL",
-   "toi": "14:32"
-  },
-  {
-   "assists": 1,
-   "gameDate": "2026-12-27",
-   "gameId": 2026020618,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "ANA",
    "pim": 0,
    "plusMinus": 0,
-   "points": 1,
-   "powerPlayGoals": 0,
-   "shifts": 19,
-   "shorthandedGoals": 0,
-   "shots": 3,
-   "teamAbbrev": "COL",
-   "toi": "13:11"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-12-20",
-   "gameId": 2026020584,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "SEA",
-   "pim": 0,
-   "plusMinus": -1,
    "points": 0,
    "powerPlayGoals": 0,
-   "shifts": 18,
+   "shifts": 17,
    "shorthandedGoals": 0,
-   "shots": 3,
-   "teamAbbrev": "COL",
-   "toi": "13:50"
+   "shots": 1,
+   "teamAbbrev": "VGK",
+   "toi": "10:38"
   }
  ],
  "seasonTotals": [
   {
-   "assists": 7,
-   "faceoffWinningPctg": 0.0,
+   "assists": 36,
    "gameTypeId": 2,
-   "gamesPlayed": 46,
-   "goals": 4,
-   "leagueAbbrev": "MTHL",
-   "pim": 16,
-   "points": 11,
-   "season": 20002001,
-   "sequence": 1,
+   "gamesPlayed": 31,
+   "goals": 17,
+   "leagueAbbrev": "T1EMBHL",
+   "pim": 12,
+   "plusMinus": 0,
+   "points": 53,
+   "season": 20102011,
+   "sequence": 141690,
    "teamName": {
-    "default": "North York"
+    "default": "Chicago Mission Bantam Minor AAA"
    }
   },
   {
-   "assists": 25,
-   "faceoffWinningPctg": 0.0,
+   "assists": 11,
    "gameTypeId": 2,
-   "gamesPlayed": 68,
-   "goals": 15,
-   "leagueAbbrev": "OPJHL",
+   "gamesPlayed": 25,
+   "goals": 12,
+   "leagueAbbrev": "HPHL U16",
    "pim": 14,
-   "points": 40,
-   "season": 20012002,
-   "sequence": 1,
+   "plusMinus": 0,
+   "points": 23,
+   "season": 20122013,
+   "sequence": 97314,
    "teamName": {
-    "default": "Couchiching"
+    "default": "Chicago Mission  U16"
    }
   },
   {
-   "assists": 25,
-   "faceoffWinningPctg": 0.0,
+   "assists": 18,
    "gameTypeId": 2,
-   "gamesPlayed": 68,
-   "goals": 15,
-   "leagueAbbrev": "OHL",
-   "pim": 14,
-   "plusMinus": 6,
-   "points": 40,
-   "powerPlayGoals": 4,
-   "season": 20022003,
+   "gamesPlayed": 25,
+   "goals": 20,
+   "leagueAbbrev": "HPHL",
+   "pim": 18,
+   "points": 38,
+   "season": 20132014,
    "sequence": 1,
-   "shorthandedGoals": 2,
    "teamName": {
-    "default": "Brampton"
+    "default": "Chi. Mission U16"
    }
-  }
- ],
- "awards": [
-  {
-   "trophy": {
-    "default": "James Norris Memorial Trophy",
-    "fr": "Trophée James Norris"
-   },
-   "seasons": [
-    {
-     "assists": 47,
-     "blockedShots": 142,
-     "gameTypeId": 2,
-     "gamesPlayed": 82,
-     "goals": 29,
-     "hits": 69,
-     "pim": 40,
-     "plusMinus": 19,
-     "points": 76,
-     "seasonId": 20162017
-    }
-   ]
-  },
-  {
-   "trophy": {
-    "default": "NHL Foundation Player Award"
-   },
-   "seasons": [
-    {
-     "assists": 43,
-     "blockedShots": 124,
-     "gameTypeId": 2,
-     "gamesPlayed": 82,
-     "goals": 17,
-     "hits": 148,
-     "pim": 65,
-     "plusMinus": -9,
-     "points": 60,
-     "seasonId": 20142015
-    }
-   ]
   }
  ],
  "currentTeamRoster": [
   {
-   "playerId": 8478406,
+   "playerId": 8478397,
    "lastName": {
-    "default": "Blackwood"
+    "default": "Andersson"
    },
    "firstName": {
-    "default": "Mackenzie"
+    "default": "Rasmus"
    },
-   "playerSlug": "mackenzie-blackwood-8478406"
+   "playerSlug": "rasmus-andersson-8478397"
   },
   {
-   "playerId": 8470613,
+   "playerId": 8477964,
    "lastName": {
-    "default": "Burns"
+    "default": "Barbashev",
+    "cs": "Barbašev",
+    "fi": "Barbashov",
+    "sk": "Barbašev"
    },
    "firstName": {
-    "default": "Brent"
+    "default": "Ivan"
    },
-   "playerSlug": "brent-burns-8470613"
+   "playerSlug": "ivan-barbashev-8477964"
   },
   {
-   "playerId": 8486171,
+   "playerId": 8483890,
    "lastName": {
-    "default": "Hughes"
+    "default": "Bowman"
    },
    "firstName": {
-    "default": "T.J."
+    "default": "Braeden"
    },
-   "playerSlug": "t-j-hughes-8486171"
+   "playerSlug": "braeden-bowman-8483890"
   }
  ]
 }
